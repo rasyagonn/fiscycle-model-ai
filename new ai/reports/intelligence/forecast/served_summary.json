@@ -1,0 +1,36 @@
+{
+  "scope": "POST_TEST_SERVING_GUARD_DIAGNOSTIC_ON_EXISTING_BENCHMARK",
+  "serving_guard": {
+    "turbidity": "PRIOR_BENCHMARK_DEGRADATION"
+  },
+  "parameter_macro_skill_pct": {
+    "ph": -0.12737928253230446,
+    "tds": 0.05334033531049054,
+    "temperature": 18.86862661412137,
+    "turbidity": -0.6595042451942329
+  },
+  "stability": {
+    "ph": {
+      "n": 3682,
+      "forecast_median_total_variation": 0.060750961444492546,
+      "observed_median_total_variation": 0.5600000000000005
+    },
+    "temperature": {
+      "n": 3682,
+      "forecast_median_total_variation": 0.3263772194358019,
+      "observed_median_total_variation": 0.3000000000000007
+    },
+    "turbidity": {
+      "n": 3682,
+      "forecast_median_total_variation": 0.8999999999999986,
+      "observed_median_total_variation": 10.975000000000001
+    },
+    "tds": {
+      "n": 3682,
+      "forecast_median_total_variation": 1.6581500975668177,
+      "observed_median_total_variation": 8.0
+    }
+  },
+  "targets": 160,
+  "trajectory_sha256": "ceb407df75fa7919633ba9571c7a4e236508484f6b4b96c02a8ba63d29065c09"
+}

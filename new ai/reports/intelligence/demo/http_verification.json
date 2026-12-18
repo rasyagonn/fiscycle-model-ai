@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "endpoints": [
+    "/health",
+    "/models/status",
+    "/predict/all",
+    "/predict/anomaly",
+    "/predict/forecast",
+    "/predict/risk",
+    "/ingest/sensor",
+    "/monitoring/performance",
+    "/predictions/latest",
+    "/predictions/history",
+    "/events/anomalies"
+  ],
+  "scope": "ACTUAL_CSV_REPLAY_OVER_LOCAL_HTTP",
+  "anomaly_parameters": 4,
+  "forecasts": 12,
+  "risk_targets": 15,
+  "operational_probabilities": 0,
+  "trajectory_points": 160,
+  "real_time_contract_test": "VALID_HISTORICAL_VALUES_WITH_SHIFTED_TEST_CLOCK",
+  "records": 180,
+  "evaluated_forecasts": 1354,
+  "evaluated_risk_scores": 1022,
+  "event_recovery": true,
+  "duplicate_rejected_as_new": true,
+  "conflicting_duplicate_409": true,
+  "latency_p95_ms": 555.1154000000678,
+  "elapsed_seconds": 96.93
+}

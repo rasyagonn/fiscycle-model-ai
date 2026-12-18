@@ -1,0 +1,20 @@
+{
+  "gap_seconds": 600,
+  "stale_seconds": 600,
+  "target_tolerance_seconds": 90,
+  "lag_tolerance_seconds": 180,
+  "minimum_history_minutes": 60,
+  "confirm_readings": 3,
+  "validity": {
+    "ph": {"minimum": 0, "maximum": 14},
+    "temperature": {"sentinels": [-127, 0]},
+    "turbidity": {"minimum": 0},
+    "tds": {"minimum": 0}
+  },
+  "units": {"ph": "pH", "temperature": "°C (assumed)", "turbidity": "raw sensor scale (unconfirmed)", "tds": "raw sensor scale (unconfirmed)"},
+  "operational_thresholds": {},
+  "engineering_review": {"jump_quantile": 0.995, "flatline_minutes": 60, "anomaly_review_fraction": 0.02},
+  "regime_split_utc": "2026-11-19T06:00:00Z",
+  "minimum_validation_skill": 0.05,
+  "interval_coverage": 0.90
+}

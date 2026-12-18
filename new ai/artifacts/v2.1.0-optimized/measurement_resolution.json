@@ -1,0 +1,26 @@
+{
+  "ph": {
+    "resolution_estimate": 0.009999999999999787,
+    "identical_runs_over_60min_rows": 0,
+    "longest_run_minutes": 25.20006311666667,
+    "missing_or_invalid": 491
+  },
+  "temperature": {
+    "resolution_estimate": 0.09999999999999787,
+    "identical_runs_over_60min_rows": 2511,
+    "longest_run_minutes": 273.17523861666666,
+    "missing_or_invalid": 0
+  },
+  "turbidity": {
+    "resolution_estimate": 0.01999999999999602,
+    "identical_runs_over_60min_rows": 3851,
+    "longest_run_minutes": 710.5120498166667,
+    "missing_or_invalid": 0
+  },
+  "tds": {
+    "resolution_estimate": 1.0,
+    "identical_runs_over_60min_rows": 5823,
+    "longest_run_minutes": 623.6569977666666,
+    "missing_or_invalid": 0
+  }
+}

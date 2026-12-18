@@ -1,0 +1,1166 @@
+{
+  "scope": "ACTUAL_ARCHIVED_VALUES_RETIMED_LIVE_CALLBACK_TO_TEST_DB_AND_WORKER",
+  "ingested": 42,
+  "duplicate": true,
+  "latest_http_status": 200,
+  "history_http_status": 200,
+  "output": {
+    "observed_at": "2026-12-18T17:09:30.988052+00:00",
+    "inference_at": "2026-12-18T17:09:38.901934+00:00",
+    "mode": "shadow",
+    "release_version": "3.0.0-final",
+    "version": "water-v3.0.0-shadow",
+    "data_quality": "VALID",
+    "history_available": 42,
+    "forecast": [
+      {
+        "current_value": 6.66,
+        "expected_change": -0.04328409197075622,
+        "fallback": false,
+        "forecast_kind": "trained_ml",
+        "horizon_minutes": 30,
+        "interval": null,
+        "interval_status": "UNAVAILABLE_UNVALIDATED_COVERAGE",
+        "issued_at": "2026-12-18T17:09:38.901934+00:00",
+        "lower_interval": null,
+        "method": "hist_residual",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "ph",
+        "predicted_value": 6.616715908029244,
+        "readiness": "experimental",
+        "reason_code": null,
+        "status": "available",
+        "target_at_utc": "2026-12-18T17:39:30.988052+00:00",
+        "target_at_wib": "2026-12-19T00:39:30.988052+07:00",
+        "unit": "pH",
+        "upper_interval": null
+      },
+      {
+        "current_value": 6.66,
+        "expected_change": 0.0,
+        "fallback": false,
+        "forecast_kind": "selected_statistical",
+        "horizon_minutes": 60,
+        "interval": null,
+        "interval_status": "UNAVAILABLE_UNVALIDATED_COVERAGE",
+        "issued_at": "2026-12-18T17:09:38.901934+00:00",
+        "lower_interval": null,
+        "method": "persistence",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "ph",
+        "predicted_value": 6.66,
+        "readiness": "baseline_only",
+        "reason_code": null,
+        "status": "available",
+        "target_at_utc": "2026-12-18T18:09:30.988052+00:00",
+        "target_at_wib": "2026-12-19T01:09:30.988052+07:00",
+        "unit": "pH",
+        "upper_interval": null
+      },
+      {
+        "current_value": 6.66,
+        "expected_change": 0.0,
+        "fallback": false,
+        "forecast_kind": "selected_statistical",
+        "horizon_minutes": 120,
+        "interval": null,
+        "interval_status": "UNAVAILABLE_UNVALIDATED_COVERAGE",
+        "issued_at": "2026-12-18T17:09:38.901934+00:00",
+        "lower_interval": null,
+        "method": "persistence",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "ph",
+        "predicted_value": 6.66,
+        "readiness": "baseline_only",
+        "reason_code": null,
+        "status": "available",
+        "target_at_utc": "2026-12-18T19:09:30.988052+00:00",
+        "target_at_wib": "2026-12-19T02:09:30.988052+07:00",
+        "unit": "pH",
+        "upper_interval": null
+      },
+      {
+        "current_value": 29.8,
+        "expected_change": -0.09982029897000899,
+        "fallback": false,
+        "forecast_kind": "trained_ml",
+        "horizon_minutes": 30,
+        "interval": null,
+        "interval_status": "UNAVAILABLE_UNVALIDATED_COVERAGE",
+        "issued_at": "2026-12-18T17:09:38.901934+00:00",
+        "lower_interval": null,
+        "method": "hist_residual",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "temperature",
+        "predicted_value": 29.70017970102999,
+        "readiness": "experimental",
+        "reason_code": null,
+        "status": "available",
+        "target_at_utc": "2026-12-18T17:39:30.988052+00:00",
+        "target_at_wib": "2026-12-19T00:39:30.988052+07:00",
+        "unit": "°C",
+        "upper_interval": null
+      },
+      {
+        "current_value": 29.8,
+        "expected_change": -0.142802986736843,
+        "fallback": false,
+        "forecast_kind": "trained_ml",
+        "horizon_minutes": 60,
+        "interval": null,
+        "interval_status": "UNAVAILABLE_UNVALIDATED_COVERAGE",
+        "issued_at": "2026-12-18T17:09:38.901934+00:00",
+        "lower_interval": null,
+        "method": "hist_residual",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "temperature",
+        "predicted_value": 29.657197013263158,
+        "readiness": "experimental",
+        "reason_code": null,
+        "status": "available",
+        "target_at_utc": "2026-12-18T18:09:30.988052+00:00",
+        "target_at_wib": "2026-12-19T01:09:30.988052+07:00",
+        "unit": "°C",
+        "upper_interval": null
+      },
+      {
+        "current_value": 29.8,
+        "expected_change": -0.29308879754369244,
+        "fallback": false,
+        "forecast_kind": "trained_ml",
+        "horizon_minutes": 120,
+        "interval": null,
+        "interval_status": "UNAVAILABLE_UNVALIDATED_COVERAGE",
+        "issued_at": "2026-12-18T17:09:38.901934+00:00",
+        "lower_interval": null,
+        "method": "hist_residual",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "temperature",
+        "predicted_value": 29.50691120245631,
+        "readiness": "experimental",
+        "reason_code": null,
+        "status": "available",
+        "target_at_utc": "2026-12-18T19:09:30.988052+00:00",
+        "target_at_wib": "2026-12-19T02:09:30.988052+07:00",
+        "unit": "°C",
+        "upper_interval": null
+      },
+      {
+        "current_value": 9.58,
+        "expected_change": 0.0,
+        "fallback": false,
+        "forecast_kind": "selected_statistical",
+        "horizon_minutes": 30,
+        "interval": null,
+        "interval_status": "UNAVAILABLE_UNVALIDATED_COVERAGE",
+        "issued_at": "2026-12-18T17:09:38.901934+00:00",
+        "lower_interval": null,
+        "method": "median",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "turbidity",
+        "predicted_value": 9.58,
+        "readiness": "baseline_only",
+        "reason_code": null,
+        "status": "available",
+        "target_at_utc": "2026-12-18T17:39:30.988052+00:00",
+        "target_at_wib": "2026-12-19T00:39:30.988052+07:00",
+        "unit": "NTU",
+        "upper_interval": null
+      },
+      {
+        "current_value": 9.58,
+        "expected_change": 0.0,
+        "fallback": false,
+        "forecast_kind": "selected_statistical",
+        "horizon_minutes": 60,
+        "interval": null,
+        "interval_status": "UNAVAILABLE_UNVALIDATED_COVERAGE",
+        "issued_at": "2026-12-18T17:09:38.901934+00:00",
+        "lower_interval": null,
+        "method": "median",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "turbidity",
+        "predicted_value": 9.58,
+        "readiness": "baseline_only",
+        "reason_code": null,
+        "status": "available",
+        "target_at_utc": "2026-12-18T18:09:30.988052+00:00",
+        "target_at_wib": "2026-12-19T01:09:30.988052+07:00",
+        "unit": "NTU",
+        "upper_interval": null
+      },
+      {
+        "current_value": 9.58,
+        "expected_change": 0.0,
+        "fallback": false,
+        "forecast_kind": "selected_statistical",
+        "horizon_minutes": 120,
+        "interval": null,
+        "interval_status": "UNAVAILABLE_UNVALIDATED_COVERAGE",
+        "issued_at": "2026-12-18T17:09:38.901934+00:00",
+        "lower_interval": null,
+        "method": "median",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "turbidity",
+        "predicted_value": 9.58,
+        "readiness": "baseline_only",
+        "reason_code": null,
+        "status": "available",
+        "target_at_utc": "2026-12-18T19:09:30.988052+00:00",
+        "target_at_wib": "2026-12-19T02:09:30.988052+07:00",
+        "unit": "NTU",
+        "upper_interval": null
+      },
+      {
+        "current_value": 335.0,
+        "expected_change": 0.0,
+        "fallback": false,
+        "forecast_kind": "selected_statistical",
+        "horizon_minutes": 30,
+        "interval": null,
+        "interval_status": "UNAVAILABLE_UNVALIDATED_COVERAGE",
+        "issued_at": "2026-12-18T17:09:38.901934+00:00",
+        "lower_interval": null,
+        "method": "persistence",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "tds",
+        "predicted_value": 335.0,
+        "readiness": "baseline_only",
+        "reason_code": null,
+        "status": "available",
+        "target_at_utc": "2026-12-18T17:39:30.988052+00:00",
+        "target_at_wib": "2026-12-19T00:39:30.988052+07:00",
+        "unit": "ppm",
+        "upper_interval": null
+      },
+      {
+        "current_value": 335.0,
+        "expected_change": 0.0,
+        "fallback": false,
+        "forecast_kind": "selected_statistical",
+        "horizon_minutes": 60,
+        "interval": null,
+        "interval_status": "UNAVAILABLE_UNVALIDATED_COVERAGE",
+        "issued_at": "2026-12-18T17:09:38.901934+00:00",
+        "lower_interval": null,
+        "method": "persistence",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "tds",
+        "predicted_value": 335.0,
+        "readiness": "baseline_only",
+        "reason_code": null,
+        "status": "available",
+        "target_at_utc": "2026-12-18T18:09:30.988052+00:00",
+        "target_at_wib": "2026-12-19T01:09:30.988052+07:00",
+        "unit": "ppm",
+        "upper_interval": null
+      },
+      {
+        "current_value": 335.0,
+        "expected_change": 1.8124290131482326,
+        "fallback": false,
+        "forecast_kind": "trained_ml",
+        "horizon_minutes": 120,
+        "interval": null,
+        "interval_status": "UNAVAILABLE_UNVALIDATED_COVERAGE",
+        "issued_at": "2026-12-18T17:09:38.901934+00:00",
+        "lower_interval": null,
+        "method": "hist_residual",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "tds",
+        "predicted_value": 336.81242901314823,
+        "readiness": "experimental",
+        "reason_code": null,
+        "status": "available",
+        "target_at_utc": "2026-12-18T19:09:30.988052+00:00",
+        "target_at_wib": "2026-12-19T02:09:30.988052+07:00",
+        "unit": "ppm",
+        "upper_interval": null
+      }
+    ],
+    "risk": [
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLD_CONFIRMED_READINGS",
+        "coverage": [
+          "ph"
+        ],
+        "coverage_scope": "PARAMETER",
+        "heuristic_indicator": {
+          "active_violation": false,
+          "distance_to_threshold": 0.16000000000000014,
+          "estimated_crossing_minutes": null,
+          "forecast_points_used": [
+            30
+          ],
+          "method": "forecast_trend_proximity",
+          "observed_outside": false,
+          "reason_codes": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "recent_range_p90_p10": 0.04999999999999982,
+          "score": 67.1506,
+          "slope_per_minute": -0.0001699915313726873,
+          "threshold_side": "lower"
+        },
+        "horizon_minutes": 30,
+        "method": "forecast_trend_proximity",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "ph",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "RESEARCH_EXCURSION_INDICATOR",
+          "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+        ],
+        "risk_category": null,
+        "risk_level": "moderate",
+        "risk_probability": null,
+        "risk_score": 67.1506,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold": {
+          "approval": "RESEARCH_ONLY_UNAPPROVED",
+          "kind": "LITERATURE_RESEARCH_RANGE",
+          "margin": 0.45,
+          "maximum": 8.0,
+          "minimum": 6.5,
+          "source": "https://www.bi.go.id/id/umkm/pembiayaan/Documents/7a88ae6b82d64bb7a201ce33492e37b8PolaPembiayaanUsahaKecilSyariahBudidayaPembesaranI.pdf#page=36",
+          "unit": "pH"
+        },
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLD_CONFIRMED_READINGS",
+        "coverage": [
+          "ph"
+        ],
+        "coverage_scope": "PARAMETER",
+        "heuristic_indicator": {
+          "active_violation": false,
+          "distance_to_threshold": 0.16000000000000014,
+          "estimated_crossing_minutes": null,
+          "forecast_points_used": [
+            30,
+            60
+          ],
+          "method": "forecast_trend_proximity",
+          "observed_outside": false,
+          "reason_codes": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "recent_range_p90_p10": 0.04999999999999982,
+          "score": 67.3773,
+          "slope_per_minute": -0.0001699915313726873,
+          "threshold_side": "lower"
+        },
+        "horizon_minutes": 60,
+        "method": "forecast_trend_proximity",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "ph",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "RESEARCH_EXCURSION_INDICATOR",
+          "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+        ],
+        "risk_category": null,
+        "risk_level": "moderate",
+        "risk_probability": null,
+        "risk_score": 67.3773,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold": {
+          "approval": "RESEARCH_ONLY_UNAPPROVED",
+          "kind": "LITERATURE_RESEARCH_RANGE",
+          "margin": 0.45,
+          "maximum": 8.0,
+          "minimum": 6.5,
+          "source": "https://www.bi.go.id/id/umkm/pembiayaan/Documents/7a88ae6b82d64bb7a201ce33492e37b8PolaPembiayaanUsahaKecilSyariahBudidayaPembesaranI.pdf#page=36",
+          "unit": "pH"
+        },
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLD_CONFIRMED_READINGS",
+        "coverage": [
+          "ph"
+        ],
+        "coverage_scope": "PARAMETER",
+        "heuristic_indicator": {
+          "active_violation": false,
+          "distance_to_threshold": 0.16000000000000014,
+          "estimated_crossing_minutes": null,
+          "forecast_points_used": [
+            30,
+            60,
+            120
+          ],
+          "method": "forecast_trend_proximity",
+          "observed_outside": false,
+          "reason_codes": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "recent_range_p90_p10": 0.04999999999999982,
+          "score": 67.8306,
+          "slope_per_minute": -0.0001699915313726873,
+          "threshold_side": "lower"
+        },
+        "horizon_minutes": 120,
+        "method": "forecast_trend_proximity",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "ph",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "RESEARCH_EXCURSION_INDICATOR",
+          "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+        ],
+        "risk_category": null,
+        "risk_level": "moderate",
+        "risk_probability": null,
+        "risk_score": 67.8306,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold": {
+          "approval": "RESEARCH_ONLY_UNAPPROVED",
+          "kind": "LITERATURE_RESEARCH_RANGE",
+          "margin": 0.45,
+          "maximum": 8.0,
+          "minimum": 6.5,
+          "source": "https://www.bi.go.id/id/umkm/pembiayaan/Documents/7a88ae6b82d64bb7a201ce33492e37b8PolaPembiayaanUsahaKecilSyariahBudidayaPembesaranI.pdf#page=36",
+          "unit": "pH"
+        },
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLD_CONFIRMED_READINGS",
+        "coverage": [
+          "temperature"
+        ],
+        "coverage_scope": "PARAMETER",
+        "heuristic_indicator": {
+          "active_violation": false,
+          "distance_to_threshold": 0.1999999999999993,
+          "estimated_crossing_minutes": null,
+          "forecast_points_used": [
+            30
+          ],
+          "method": "forecast_trend_proximity",
+          "observed_outside": false,
+          "reason_codes": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "recent_range_p90_p10": 0.0,
+          "score": 85.5,
+          "slope_per_minute": 1.2040946025956951e-15,
+          "threshold_side": "upper"
+        },
+        "horizon_minutes": 30,
+        "method": "forecast_trend_proximity",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "temperature",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "RESEARCH_EXCURSION_INDICATOR",
+          "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+        ],
+        "risk_category": null,
+        "risk_level": "high",
+        "risk_probability": null,
+        "risk_score": 85.5,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold": {
+          "approval": "RESEARCH_ONLY_UNAPPROVED",
+          "kind": "LITERATURE_RESEARCH_RANGE",
+          "margin": 2.0,
+          "maximum": 30.0,
+          "minimum": 25.0,
+          "source": "https://ejournal-balitbang.kkp.go.id/index.php/jra/article/download/12653/8517#page=16",
+          "unit": "°C"
+        },
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLD_CONFIRMED_READINGS",
+        "coverage": [
+          "temperature"
+        ],
+        "coverage_scope": "PARAMETER",
+        "heuristic_indicator": {
+          "active_violation": false,
+          "distance_to_threshold": 0.1999999999999993,
+          "estimated_crossing_minutes": null,
+          "forecast_points_used": [
+            30,
+            60
+          ],
+          "method": "forecast_trend_proximity",
+          "observed_outside": false,
+          "reason_codes": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "recent_range_p90_p10": 0.0,
+          "score": 85.5,
+          "slope_per_minute": 1.2040946025956951e-15,
+          "threshold_side": "upper"
+        },
+        "horizon_minutes": 60,
+        "method": "forecast_trend_proximity",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "temperature",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "RESEARCH_EXCURSION_INDICATOR",
+          "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+        ],
+        "risk_category": null,
+        "risk_level": "high",
+        "risk_probability": null,
+        "risk_score": 85.5,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold": {
+          "approval": "RESEARCH_ONLY_UNAPPROVED",
+          "kind": "LITERATURE_RESEARCH_RANGE",
+          "margin": 2.0,
+          "maximum": 30.0,
+          "minimum": 25.0,
+          "source": "https://ejournal-balitbang.kkp.go.id/index.php/jra/article/download/12653/8517#page=16",
+          "unit": "°C"
+        },
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLD_CONFIRMED_READINGS",
+        "coverage": [
+          "temperature"
+        ],
+        "coverage_scope": "PARAMETER",
+        "heuristic_indicator": {
+          "active_violation": false,
+          "distance_to_threshold": 0.1999999999999993,
+          "estimated_crossing_minutes": null,
+          "forecast_points_used": [
+            30,
+            60,
+            120
+          ],
+          "method": "forecast_trend_proximity",
+          "observed_outside": false,
+          "reason_codes": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "recent_range_p90_p10": 0.0,
+          "score": 85.5,
+          "slope_per_minute": 1.2040946025956951e-15,
+          "threshold_side": "upper"
+        },
+        "horizon_minutes": 120,
+        "method": "forecast_trend_proximity",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "temperature",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "RESEARCH_EXCURSION_INDICATOR",
+          "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+        ],
+        "risk_category": null,
+        "risk_level": "high",
+        "risk_probability": null,
+        "risk_score": 85.5,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold": {
+          "approval": "RESEARCH_ONLY_UNAPPROVED",
+          "kind": "LITERATURE_RESEARCH_RANGE",
+          "margin": 2.0,
+          "maximum": 30.0,
+          "minimum": 25.0,
+          "source": "https://ejournal-balitbang.kkp.go.id/index.php/jra/article/download/12653/8517#page=16",
+          "unit": "°C"
+        },
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLD_CONFIRMED_READINGS",
+        "coverage": [
+          "turbidity"
+        ],
+        "coverage_scope": "PARAMETER",
+        "heuristic_indicator": {
+          "active_violation": false,
+          "distance_to_threshold": 79.22,
+          "estimated_crossing_minutes": null,
+          "forecast_points_used": [
+            30
+          ],
+          "method": "forecast_trend_proximity",
+          "observed_outside": false,
+          "reason_codes": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "recent_range_p90_p10": 0.7379999999999995,
+          "score": 0.0,
+          "slope_per_minute": 0.0016291079972759795,
+          "threshold_side": "upper"
+        },
+        "horizon_minutes": 30,
+        "method": "forecast_trend_proximity",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "turbidity",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "RESEARCH_EXCURSION_INDICATOR"
+        ],
+        "risk_category": null,
+        "risk_level": "low",
+        "risk_probability": null,
+        "risk_score": 0.0,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold": {
+          "approval": "RESEARCH_ONLY_UNAPPROVED",
+          "kind": "SITE_EMPIRICAL_EXCURSION",
+          "margin": 25.0,
+          "maximum": 88.8,
+          "minimum": null,
+          "source": "TRAIN_ONLY_DATA_CONTROL_Q95",
+          "unit": "NTU"
+        },
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLD_CONFIRMED_READINGS",
+        "coverage": [
+          "turbidity"
+        ],
+        "coverage_scope": "PARAMETER",
+        "heuristic_indicator": {
+          "active_violation": false,
+          "distance_to_threshold": 79.22,
+          "estimated_crossing_minutes": null,
+          "forecast_points_used": [
+            30,
+            60
+          ],
+          "method": "forecast_trend_proximity",
+          "observed_outside": false,
+          "reason_codes": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "recent_range_p90_p10": 0.7379999999999995,
+          "score": 0.0,
+          "slope_per_minute": 0.0016291079972759795,
+          "threshold_side": "upper"
+        },
+        "horizon_minutes": 60,
+        "method": "forecast_trend_proximity",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "turbidity",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "RESEARCH_EXCURSION_INDICATOR"
+        ],
+        "risk_category": null,
+        "risk_level": "low",
+        "risk_probability": null,
+        "risk_score": 0.0,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold": {
+          "approval": "RESEARCH_ONLY_UNAPPROVED",
+          "kind": "SITE_EMPIRICAL_EXCURSION",
+          "margin": 25.0,
+          "maximum": 88.8,
+          "minimum": null,
+          "source": "TRAIN_ONLY_DATA_CONTROL_Q95",
+          "unit": "NTU"
+        },
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLD_CONFIRMED_READINGS",
+        "coverage": [
+          "turbidity"
+        ],
+        "coverage_scope": "PARAMETER",
+        "heuristic_indicator": {
+          "active_violation": false,
+          "distance_to_threshold": 79.22,
+          "estimated_crossing_minutes": null,
+          "forecast_points_used": [
+            30,
+            60,
+            120
+          ],
+          "method": "forecast_trend_proximity",
+          "observed_outside": false,
+          "reason_codes": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "recent_range_p90_p10": 0.7379999999999995,
+          "score": 0.0,
+          "slope_per_minute": 0.0016291079972759795,
+          "threshold_side": "upper"
+        },
+        "horizon_minutes": 120,
+        "method": "forecast_trend_proximity",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "turbidity",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "RESEARCH_EXCURSION_INDICATOR"
+        ],
+        "risk_category": null,
+        "risk_level": "low",
+        "risk_probability": null,
+        "risk_score": 0.0,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold": {
+          "approval": "RESEARCH_ONLY_UNAPPROVED",
+          "kind": "SITE_EMPIRICAL_EXCURSION",
+          "margin": 25.0,
+          "maximum": 88.8,
+          "minimum": null,
+          "source": "TRAIN_ONLY_DATA_CONTROL_Q95",
+          "unit": "NTU"
+        },
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLD_CONFIRMED_READINGS",
+        "coverage": [
+          "tds"
+        ],
+        "coverage_scope": "PARAMETER",
+        "heuristic_indicator": {
+          "active_violation": false,
+          "distance_to_threshold": 171.0,
+          "estimated_crossing_minutes": null,
+          "forecast_points_used": [
+            30
+          ],
+          "method": "forecast_trend_proximity",
+          "observed_outside": false,
+          "reason_codes": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "recent_range_p90_p10": 0.6000000000000227,
+          "score": 0.0,
+          "slope_per_minute": 0.022109042407765688,
+          "threshold_side": "upper"
+        },
+        "horizon_minutes": 30,
+        "method": "forecast_trend_proximity",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "tds",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "RESEARCH_EXCURSION_INDICATOR"
+        ],
+        "risk_category": null,
+        "risk_level": "low",
+        "risk_probability": null,
+        "risk_score": 0.0,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold": {
+          "approval": "RESEARCH_ONLY_UNAPPROVED",
+          "kind": "SITE_EMPIRICAL_EXCURSION",
+          "margin": 75.0,
+          "maximum": 506.0,
+          "minimum": null,
+          "source": "TRAIN_ONLY_DATA_CONTROL_Q95",
+          "unit": "ppm"
+        },
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLD_CONFIRMED_READINGS",
+        "coverage": [
+          "tds"
+        ],
+        "coverage_scope": "PARAMETER",
+        "heuristic_indicator": {
+          "active_violation": false,
+          "distance_to_threshold": 171.0,
+          "estimated_crossing_minutes": null,
+          "forecast_points_used": [
+            30,
+            60
+          ],
+          "method": "forecast_trend_proximity",
+          "observed_outside": false,
+          "reason_codes": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "recent_range_p90_p10": 0.6000000000000227,
+          "score": 0.0,
+          "slope_per_minute": 0.022109042407765688,
+          "threshold_side": "upper"
+        },
+        "horizon_minutes": 60,
+        "method": "forecast_trend_proximity",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "tds",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "RESEARCH_EXCURSION_INDICATOR"
+        ],
+        "risk_category": null,
+        "risk_level": "low",
+        "risk_probability": null,
+        "risk_score": 0.0,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold": {
+          "approval": "RESEARCH_ONLY_UNAPPROVED",
+          "kind": "SITE_EMPIRICAL_EXCURSION",
+          "margin": 75.0,
+          "maximum": 506.0,
+          "minimum": null,
+          "source": "TRAIN_ONLY_DATA_CONTROL_Q95",
+          "unit": "ppm"
+        },
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLD_CONFIRMED_READINGS",
+        "coverage": [
+          "tds"
+        ],
+        "coverage_scope": "PARAMETER",
+        "heuristic_indicator": {
+          "active_violation": false,
+          "distance_to_threshold": 171.0,
+          "estimated_crossing_minutes": null,
+          "forecast_points_used": [
+            30,
+            60,
+            120
+          ],
+          "method": "forecast_trend_proximity",
+          "observed_outside": false,
+          "reason_codes": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "recent_range_p90_p10": 0.6000000000000227,
+          "score": 0.0,
+          "slope_per_minute": 0.022109042407765688,
+          "threshold_side": "upper"
+        },
+        "horizon_minutes": 120,
+        "method": "forecast_trend_proximity",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "tds",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "RESEARCH_EXCURSION_INDICATOR"
+        ],
+        "risk_category": null,
+        "risk_level": "low",
+        "risk_probability": null,
+        "risk_score": 0.0,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold": {
+          "approval": "RESEARCH_ONLY_UNAPPROVED",
+          "kind": "SITE_EMPIRICAL_EXCURSION",
+          "margin": 75.0,
+          "maximum": 506.0,
+          "minimum": null,
+          "source": "TRAIN_ONLY_DATA_CONTROL_Q95",
+          "unit": "ppm"
+        },
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLDS_ON_COVERED_PARAMETERS",
+        "contributing_factors": {
+          "ph": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "tds": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "temperature": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "turbidity": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ]
+        },
+        "coverage": [
+          "ph",
+          "temperature",
+          "turbidity",
+          "tds"
+        ],
+        "coverage_scope": "FOUR_PARAMETER_HEURISTIC",
+        "highest_contributing_parameter": "temperature",
+        "horizon_minutes": 30,
+        "method": "max_parameter_heuristic",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "overall",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+        ],
+        "risk_category": null,
+        "risk_level": "high",
+        "risk_probability": null,
+        "risk_score": 85.5,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLDS_ON_COVERED_PARAMETERS",
+        "contributing_factors": {
+          "ph": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "tds": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "temperature": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "turbidity": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ]
+        },
+        "coverage": [
+          "ph",
+          "temperature",
+          "turbidity",
+          "tds"
+        ],
+        "coverage_scope": "FOUR_PARAMETER_HEURISTIC",
+        "highest_contributing_parameter": "temperature",
+        "horizon_minutes": 60,
+        "method": "max_parameter_heuristic",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "overall",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+        ],
+        "risk_category": null,
+        "risk_level": "high",
+        "risk_probability": null,
+        "risk_score": 85.5,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "active_violation": false,
+        "active_violation_scope": "RESEARCH_THRESHOLDS_ON_COVERED_PARAMETERS",
+        "contributing_factors": {
+          "ph": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "tds": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "temperature": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "turbidity": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ]
+        },
+        "coverage": [
+          "ph",
+          "temperature",
+          "turbidity",
+          "tds"
+        ],
+        "coverage_scope": "FOUR_PARAMETER_HEURISTIC",
+        "highest_contributing_parameter": "temperature",
+        "horizon_minutes": 120,
+        "method": "max_parameter_heuristic",
+        "model_version": "water-v3.0.0-shadow",
+        "parameter": "overall",
+        "prediction_scope": "FUTURE_RESEARCH_EXCURSION_INDICATOR",
+        "probability": null,
+        "probability_reliability": "HEURISTIC_NOT_A_PROBABILITY",
+        "readiness": "experimental",
+        "reason_codes": [
+          "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+        ],
+        "risk_category": null,
+        "risk_level": "high",
+        "risk_probability": null,
+        "risk_score": 85.5,
+        "score_type": "heuristic",
+        "status": "available",
+        "threshold_approval": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_approval_status": "RESEARCH_ONLY_UNAPPROVED",
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      }
+    ],
+    "anomaly": {
+      "active_events": [],
+      "candidate_notification_ids": [],
+      "data_quality": "VALID",
+      "event_id": null,
+      "event_timestamp": "2026-12-18T17:09:30.988052+00:00",
+      "legacy_status": "NO_FLAG",
+      "method": "rules_contextual_isolation_forest",
+      "notification_delivery": "REVIEW_CANDIDATES_ONLY",
+      "operational_status": {
+        "ph": null,
+        "tds": null,
+        "temperature": null,
+        "turbidity": null
+      },
+      "parameters": {
+        "ph": {
+          "data_quality": "VALID",
+          "method": "parameter_sensor_rules_and_context",
+          "operational_violation": null,
+          "reason_codes": [],
+          "status": "normal",
+          "unit": "pH"
+        },
+        "tds": {
+          "data_quality": "VALID",
+          "method": "parameter_sensor_rules_and_context",
+          "operational_violation": null,
+          "reason_codes": [],
+          "status": "normal",
+          "unit": "ppm"
+        },
+        "temperature": {
+          "data_quality": "VALID",
+          "method": "parameter_sensor_rules_and_context",
+          "operational_violation": null,
+          "reason_codes": [],
+          "status": "normal",
+          "unit": "°C"
+        },
+        "turbidity": {
+          "data_quality": "VALID",
+          "method": "parameter_sensor_rules_and_context",
+          "operational_violation": null,
+          "reason_codes": [],
+          "status": "normal",
+          "unit": "NTU"
+        }
+      },
+      "readiness": "experimental",
+      "reason_codes": {
+        "multivariate": [],
+        "ph": [],
+        "tds": [],
+        "temperature": [],
+        "turbidity": []
+      },
+      "score": 0.4054186880048123,
+      "score_type": "UNSCALED_ISOLATION_FOREST",
+      "scores": {
+        "context": 0.4054186880048123,
+        "point": 0.5125018435966667
+      },
+      "severity": "none",
+      "status": "normal"
+    }
+  }
+}

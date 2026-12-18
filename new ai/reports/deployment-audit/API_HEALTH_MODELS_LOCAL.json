@@ -1,0 +1,239 @@
+{
+  "scope": "ISOLATED_LOOPBACK_DEFAULT_POLICY",
+  "health": {
+    "ready": true,
+    "service_available": true,
+    "version": "water-v3.0.0-shadow",
+    "release": "3.0.0-final",
+    "artifact_status": "VERIFIED",
+    "worker": "running",
+    "database": "available",
+    "feed": "callback_only",
+    "operational_risk_enabled": false
+  },
+  "models_status": {
+    "version": "water-v3.0.0-shadow",
+    "release": "3.0.0-final",
+    "units": {
+      "ph": "pH",
+      "temperature": "°C",
+      "turbidity": "NTU",
+      "tds": "ppm"
+    },
+    "anomaly": {
+      "readiness": "experimental",
+      "persistent_episodes": true
+    },
+    "forecast": [
+      {
+        "parameter": "ph",
+        "horizon": 30,
+        "algorithm": "hist_residual",
+        "readiness": "experimental"
+      },
+      {
+        "parameter": "ph",
+        "horizon": 60,
+        "algorithm": "persistence",
+        "readiness": "baseline_only"
+      },
+      {
+        "parameter": "ph",
+        "horizon": 120,
+        "algorithm": "persistence",
+        "readiness": "baseline_only"
+      },
+      {
+        "parameter": "temperature",
+        "horizon": 30,
+        "algorithm": "hist_residual",
+        "readiness": "experimental"
+      },
+      {
+        "parameter": "temperature",
+        "horizon": 60,
+        "algorithm": "hist_residual",
+        "readiness": "experimental"
+      },
+      {
+        "parameter": "temperature",
+        "horizon": 120,
+        "algorithm": "hist_residual",
+        "readiness": "experimental"
+      },
+      {
+        "parameter": "turbidity",
+        "horizon": 30,
+        "algorithm": "median",
+        "readiness": "baseline_only"
+      },
+      {
+        "parameter": "turbidity",
+        "horizon": 60,
+        "algorithm": "median",
+        "readiness": "baseline_only"
+      },
+      {
+        "parameter": "turbidity",
+        "horizon": 120,
+        "algorithm": "median",
+        "readiness": "baseline_only"
+      },
+      {
+        "parameter": "tds",
+        "horizon": 30,
+        "algorithm": "persistence",
+        "readiness": "baseline_only"
+      },
+      {
+        "parameter": "tds",
+        "horizon": 60,
+        "algorithm": "persistence",
+        "readiness": "baseline_only"
+      },
+      {
+        "parameter": "tds",
+        "horizon": 120,
+        "algorithm": "hist_residual",
+        "readiness": "experimental"
+      }
+    ],
+    "risk": [
+      {
+        "parameter": "ph",
+        "horizon": 30,
+        "readiness": "experimental",
+        "trained_classifier": false,
+        "method": "forecast_trend_proximity",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "ph",
+        "horizon": 60,
+        "readiness": "experimental",
+        "trained_classifier": false,
+        "method": "forecast_trend_proximity",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "ph",
+        "horizon": 120,
+        "readiness": "experimental",
+        "trained_classifier": true,
+        "method": "forecast_trend_proximity",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "temperature",
+        "horizon": 30,
+        "readiness": "experimental",
+        "trained_classifier": true,
+        "method": "forecast_trend_proximity",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "temperature",
+        "horizon": 60,
+        "readiness": "experimental",
+        "trained_classifier": true,
+        "method": "forecast_trend_proximity",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "temperature",
+        "horizon": 120,
+        "readiness": "experimental",
+        "trained_classifier": true,
+        "method": "forecast_trend_proximity",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "turbidity",
+        "horizon": 30,
+        "readiness": "experimental",
+        "trained_classifier": false,
+        "method": "forecast_trend_proximity",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "turbidity",
+        "horizon": 60,
+        "readiness": "experimental",
+        "trained_classifier": false,
+        "method": "forecast_trend_proximity",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "turbidity",
+        "horizon": 120,
+        "readiness": "experimental",
+        "trained_classifier": false,
+        "method": "forecast_trend_proximity",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "tds",
+        "horizon": 30,
+        "readiness": "experimental",
+        "trained_classifier": false,
+        "method": "forecast_trend_proximity",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "tds",
+        "horizon": 60,
+        "readiness": "experimental",
+        "trained_classifier": false,
+        "method": "forecast_trend_proximity",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "tds",
+        "horizon": 120,
+        "readiness": "experimental",
+        "trained_classifier": false,
+        "method": "forecast_trend_proximity",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "overall",
+        "horizon": 30,
+        "readiness": "experimental",
+        "trained_classifier": true,
+        "method": "max_parameter_heuristic",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "overall",
+        "horizon": 60,
+        "readiness": "experimental",
+        "trained_classifier": true,
+        "method": "max_parameter_heuristic",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      },
+      {
+        "parameter": "overall",
+        "horizon": 120,
+        "readiness": "experimental",
+        "trained_classifier": true,
+        "method": "max_parameter_heuristic",
+        "operational_probability": false,
+        "threshold_policy_version": "clarias-and-site-excursion-research-v3+7d70d59ff408"
+      }
+    ]
+  }
+}

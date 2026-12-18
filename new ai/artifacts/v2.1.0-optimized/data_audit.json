@@ -1,0 +1,218 @@
+{
+  "dimensions": [
+    25933,
+    17
+  ],
+  "columns": [
+    "id",
+    "created_at",
+    "pool_id",
+    "ph",
+    "tds",
+    "turbidity",
+    "temperature",
+    "ph_mv",
+    "ph_mv_min",
+    "ph_mv_max",
+    "ph_noise_mv",
+    "rssi",
+    "uptime_s",
+    "turb_mv",
+    "ph_ema",
+    "psu_status",
+    "created_at_wib"
+  ],
+  "dtypes": {
+    "id": "int64",
+    "created_at": "datetime64[us, UTC]",
+    "pool_id": "str",
+    "ph": "float64",
+    "tds": "float64",
+    "turbidity": "float64",
+    "temperature": "float64",
+    "ph_mv": "float64",
+    "ph_mv_min": "float64",
+    "ph_mv_max": "float64",
+    "ph_noise_mv": "float64",
+    "rssi": "float64",
+    "uptime_s": "float64",
+    "turb_mv": "float64",
+    "ph_ema": "float64",
+    "psu_status": "object",
+    "created_at_wib": "str"
+  },
+  "pond_counts": {
+    "catfish_control": 25933
+  },
+  "id_duplicates": 0,
+  "duplicate_rows": 0,
+  "duplicate_timestamps": 0,
+  "timestamp_wib_disagreements": 0,
+  "missing": {
+    "id": 0,
+    "created_at": 0,
+    "pool_id": 0,
+    "ph": 491,
+    "tds": 0,
+    "turbidity": 0,
+    "temperature": 0,
+    "ph_mv": 3987,
+    "ph_mv_min": 3987,
+    "ph_mv_max": 3987,
+    "ph_noise_mv": 3987,
+    "rssi": 4018,
+    "uptime_s": 3987,
+    "turb_mv": 3987,
+    "ph_ema": 5162,
+    "psu_status": 8640,
+    "created_at_wib": 0
+  },
+  "utc_start": "2026-11-03T13:36:37.214743+00:00",
+  "utc_end": "2026-12-11T14:59:35.467670+00:00",
+  "wib_start": "2026-11-03T20:36:37.214743",
+  "wib_end": "2026-12-11T21:59:35.467670",
+  "cadence_seconds": {
+    "count": 25932.0,
+    "mean": 126.8000251784282,
+    "std": 54.20649553937006,
+    "min": 0.87769,
+    "1%": 122.61178576,
+    "25%": 125.91736949999999,
+    "50%": 125.996403,
+    "75%": 126.077358,
+    "95%": 126.4453402,
+    "99%": 129.15457745,
+    "max": 5526.418427
+  },
+  "gaps_gt_seconds": {
+    "180": 61,
+    "300": 22,
+    "600": 13,
+    "3600": 2,
+    "86400": 0
+  },
+  "distribution_scope": "TRAIN_ONLY",
+  "train_parameters": {
+    "ph": {
+      "count": 17662.0,
+      "mean": 9.102194541954479,
+      "std": 1.7524148260730101,
+      "min": 0.1,
+      "1%": 3.8461000000000003,
+      "25%": 7.66,
+      "50%": 9.86,
+      "75%": 10.67,
+      "99%": 11.38,
+      "max": 13.17
+    },
+    "temperature": {
+      "count": 18153.0,
+      "mean": 30.066677684129345,
+      "std": 0.7710071559647168,
+      "min": 27.4,
+      "1%": 27.8,
+      "25%": 29.6,
+      "50%": 30.1,
+      "75%": 30.6,
+      "99%": 31.4,
+      "max": 31.6
+    },
+    "turbidity": {
+      "count": 18153.0,
+      "mean": 18.323391175012393,
+      "std": 29.83542338837732,
+      "min": 0.0,
+      "1%": 0.0,
+      "25%": 0.15,
+      "50%": 3.84,
+      "75%": 19.54,
+      "99%": 90.0,
+      "max": 96.16
+    },
+    "tds": {
+      "count": 18153.0,
+      "mean": 387.1909326282157,
+      "std": 49.19131855581786,
+      "min": 20.0,
+      "1%": 320.0,
+      "25%": 359.0,
+      "50%": 370.0,
+      "75%": 396.0,
+      "99%": 531.0,
+      "max": 549.0
+    }
+  },
+  "train_pearson": {
+    "ph": {
+      "ph": 1.0,
+      "temperature": 0.406112,
+      "turbidity": 0.426795,
+      "tds": -0.382085
+    },
+    "temperature": {
+      "ph": 0.406112,
+      "temperature": 1.0,
+      "turbidity": 0.233959,
+      "tds": -0.130793
+    },
+    "turbidity": {
+      "ph": 0.426795,
+      "temperature": 0.233959,
+      "turbidity": 1.0,
+      "tds": -0.227524
+    },
+    "tds": {
+      "ph": -0.382085,
+      "temperature": -0.130793,
+      "turbidity": -0.227524,
+      "tds": 1.0
+    }
+  },
+  "train_spearman": {
+    "ph": {
+      "ph": 1.0,
+      "temperature": 0.559986,
+      "turbidity": 0.207116,
+      "tds": -0.21212
+    },
+    "temperature": {
+      "ph": 0.559986,
+      "temperature": 1.0,
+      "turbidity": 0.202026,
+      "tds": -0.163779
+    },
+    "turbidity": {
+      "ph": 0.207116,
+      "temperature": 0.202026,
+      "turbidity": 1.0,
+      "tds": 0.042455
+    },
+    "tds": {
+      "ph": -0.21212,
+      "temperature": -0.163779,
+      "turbidity": 0.042455,
+      "tds": 1.0
+    }
+  },
+  "train_qa": {
+    "ph": {
+      "VALID": 17662,
+      "MISSING": 491
+    },
+    "temperature": {
+      "VALID": 18153
+    },
+    "turbidity": {
+      "VALID": 18153
+    },
+    "tds": {
+      "VALID": 18153
+    }
+  },
+  "train_parameter_zeros": {
+    "ph": 0,
+    "temperature": 0,
+    "turbidity": 4431,
+    "tds": 0
+  }
+}

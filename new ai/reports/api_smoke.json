@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "tests": [
+    "startup and model status",
+    "12 frozen forecasts match offline values, real Isolation Forest and 15 explicit risk abstentions",
+    "specialized routes match unified route",
+    "one-day outage and future-input rejection",
+    "missing token rejected"
+  ],
+  "source": "ACTUAL_LOOPBACK_HTTP",
+  "forecast_matches": 12
+}

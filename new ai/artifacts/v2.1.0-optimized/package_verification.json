@@ -1,0 +1,13 @@
+{
+  "artifacts": {
+    "smoke": "PASS"
+  },
+  "artifacts/v2.1.0-optimized": {
+    "smoke": "PASS"
+  },
+  "research_opt_in": {
+    "historical_non_probability_scores": 3,
+    "realtime_disabled": true,
+    "unknown_pond_abstains": true
+  }
+}

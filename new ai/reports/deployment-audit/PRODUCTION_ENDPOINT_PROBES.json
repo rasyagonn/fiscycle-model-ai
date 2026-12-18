@@ -1,0 +1,62 @@
+[
+  {
+    "method": "GET",
+    "url": "https://fiscycle.com/",
+    "status_and_tls_verify": "200 0",
+    "response_format": "HTML_OR_TEXT"
+  },
+  {
+    "method": "GET",
+    "url": "https://fiscycle.com/api/ai/bridge",
+    "status_and_tls_verify": "200 0",
+    "json_keys": [
+      "ok",
+      "mode",
+      "service",
+      "services"
+    ],
+    "ok": true,
+    "mode": "DETERMINISTIC_FALLBACK",
+    "service": "fiscycle-model-api-v2.1.0",
+    "services_fields": [
+      "water_quality",
+      "bsf"
+    ],
+    "services_status": {}
+  },
+  {
+    "method": "GET",
+    "url": "https://fiscycle.com/api/pools/telemetry",
+    "status_and_tls_verify": "401 0",
+    "json_keys": [
+      "ok",
+      "error"
+    ],
+    "ok": false,
+    "error": "Belum login"
+  },
+  {
+    "method": "GET",
+    "url": "https://fiscycle.com/api/ai/recommend",
+    "status_and_tls_verify": "404 0",
+    "response_format": "HTML_OR_TEXT"
+  },
+  {
+    "method": "GET",
+    "url": "https://fiscycle.com/health",
+    "status_and_tls_verify": "404 0",
+    "response_format": "HTML_OR_TEXT"
+  },
+  {
+    "method": "GET",
+    "url": "https://fiscycle.com/models/status",
+    "status_and_tls_verify": "404 0",
+    "response_format": "HTML_OR_TEXT"
+  },
+  {
+    "method": "GET",
+    "url": "https://fiscycle.com/api/pools",
+    "status_and_tls_verify": "404 0",
+    "response_format": "HTML_OR_TEXT"
+  }
+]

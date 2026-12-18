@@ -1,0 +1,57 @@
+{
+  "observed_at_utc": "2026-12-18T17:10:04.943959+00:00",
+  "dashboard_bridge": {
+    "url": "https://fiscycle.com/api/ai/bridge",
+    "http_status": "200",
+    "server_date": "Fri, 18 Dec 2026 17:10:07 GMT",
+    "response": {
+      "ok": true,
+      "mode": "DETERMINISTIC_FALLBACK",
+      "service": "fiscycle-model-api-v2.1.0",
+      "services": {
+        "water_quality": {
+          "ready": true,
+          "scope": "HISTORICAL_REPLAY",
+          "models": "Water A (QA) + Water B (HGB/XGBoost/LightGBM 30/60/120m) + Water C (DSS C01-C06)"
+        },
+        "bsf": {
+          "ready": true,
+          "model": "BSF Model B1 (HGB) + YOLO A1 + MobileNetV3 A2 v3 + BSF DSS",
+          "status": [
+            "RESEARCH_PROTOTYPE",
+            "NOT_FIELD_VALIDATED"
+          ]
+        }
+      }
+    }
+  },
+  "prod_ref": {
+    "status": "200",
+    "sha": "7579788bf420c4bc2dced4230f518e939e4721d8"
+  },
+  "prod_deployments": {
+    "status": "200",
+    "records": []
+  },
+  "commit_status": {
+    "status": "200",
+    "combined_state": "success",
+    "statuses": [
+      {
+        "context": "Vercel",
+        "state": "success",
+        "description": "Deployment has completed"
+      }
+    ]
+  },
+  "commit_check_runs": {
+    "status": "200",
+    "checks": [
+      {
+        "name": "Vercel Preview Comments",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  }
+}

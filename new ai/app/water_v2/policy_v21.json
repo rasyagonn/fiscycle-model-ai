@@ -1,0 +1,21 @@
+{
+  "version": "water-v2.1.0-experimental",
+  "operational_thresholds": {},
+  "risk_registry_version": "clarias-research-v1",
+  "research_thresholds": {
+    "ph": {"minimum": 6.5, "maximum": 8.0, "unit": "pH", "species": "Clarias gariepinus (African catfish)", "context": "reference range for catfish cultivation; stock and calibration at monitored pond unverified", "source": "https://www.bi.go.id/id/umkm/pembiayaan/Documents/7a88ae6b82d64bb7a201ce33492e37b8PolaPembiayaanUsahaKecilSyariahBudidayaPembesaranI.pdf#page=36", "approval": "RESEARCH_ONLY_UNAPPROVED"},
+    "temperature": {"minimum": 25, "maximum": 30, "unit": "°C (sensor scale inferred)", "species": "Clarias gariepinus (African catfish)", "context": "SNI 6484.3:2014 range quoted in aquaculture experiment; transfer to this pond is unverified", "source": "https://ejournal-balitbang.kkp.go.id/index.php/jra/article/download/12653/8517#page=16", "approval": "RESEARCH_ONLY_UNAPPROVED"}
+  },
+  "anomaly_events": {
+    "confirm_readings": 3,
+    "recover_readings": 3,
+    "cooldown_minutes": 30,
+    "escalate_minutes": 30,
+    "flatline_quantile": 0.99,
+    "flatline_min_minutes": 60,
+    "robust_z_limit": 6,
+    "if_review_fraction": 0.01
+  },
+  "risk_feasibility": {"min_train_episodes": 10, "min_partition_episodes": 3, "min_rows_per_class": 30, "episode_merge_minutes": 30, "min_reportable_calibration_episodes": 5},
+  "forecast_selection": {"min_macro_skill": 0.05, "min_positive_folds": 2}
+}

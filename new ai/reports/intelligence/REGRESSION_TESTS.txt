@@ -1,0 +1,15 @@
+﻿Python backend regression
+.................................                                        [100%]
+33 passed, 31701 warnings in 11.62s
+Node dashboard contract regression
+✔ passes through the actual HTTP output at every supported dashboard horizon (2.1722ms)
+✔ does not substitute a browser threshold or map output from another pond (4.4736ms)
+✔ suppresses expired point forecasts and risk in a stale live snapshot (2.8785ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 165.391

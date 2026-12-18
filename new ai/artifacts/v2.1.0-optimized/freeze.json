@@ -1,0 +1,287 @@
+{
+  "version": "water-v2.1.0-experimental",
+  "sha256_bundle": "d5055d34bd14a1c7f15067ebbe2c34512f9953aa1cd73c829e073ed77325cde7",
+  "sha256_source": "c923ea754f0fa16a44029268e0ea7acf270d3fb6d968b943c296793f47a0f0e9",
+  "code_sha256": {
+    "optimize_water_v21.py": "8ac508d33203e5852021b37993908563ac1fb932e937845df5f02922285ec6a2",
+    "data.py": "1dbbbda6b2226f620f8067185573ca0e8319d4fdce72a72419cc36778a98a5e7",
+    "anomaly.py": "4e893992a1e433d70897a1316152a2b7017822279616c9dbe72edaca5103e413",
+    "risk.py": "9d1b8ba4bc02ca435f73ff52cbddb8e65911da5596d068d6818358723fd61b75",
+    "policy.json": "3b817b85858439735c99a4d37cd5b012e69cb50650c90fee8071975f235bac3d",
+    "policy_v21.json": "14886ae3b1e621852f2e48adc995c4213f9f0d1faa0f9ecce15fdc051b32f5f6",
+    "optimization.py": "b3d76339cff3bcd794bf6701e9d361bb9b0e0c16ac636ed8cc7f9eaf0a96d2ec",
+    "events_v21.py": "3c4a76af8ef439112c79c8c69a0e92d2c6879ad979a84dd2f5bedf18f85f7f10",
+    "risk_v21.py": "74e4aa4dbda15de828dfbcb9463e4ef26307ae816f38e1a5a30f41851d06ee87"
+  },
+  "versions": {
+    "python": "3.13.3",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0",
+    "pydantic": "2.13.4",
+    "matplotlib": "3.11.2"
+  },
+  "previous_bundle_sha256": "51b4b20f9dd9688fd747ee62b1fd1dccfb46722cc16d130db95d010c266c1031",
+  "previous_split": {
+    "train": {
+      "rows": 18153,
+      "first_utc": "2026-11-03T13:36:37.214743+00:00",
+      "last_utc": "2026-11-30T05:43:04.366658+00:00"
+    },
+    "selection": {
+      "rows": 1945,
+      "first_utc": "2026-11-30T05:45:10.081017+00:00",
+      "last_utc": "2026-12-03T02:48:24.029306+00:00"
+    },
+    "calibration": {
+      "rows": 1945,
+      "first_utc": "2026-12-03T02:50:30.176968+00:00",
+      "last_utc": "2026-12-05T22:52:49.889832+00:00"
+    },
+    "test": {
+      "rows": 3890,
+      "first_utc": "2026-12-05T22:54:55.815382+00:00",
+      "last_utc": "2026-12-11T14:59:35.467670+00:00"
+    }
+  },
+  "walk_forward_train_boundaries": [
+    "2026-11-20T04:09:21.828687+00:00",
+    "2026-11-24T22:40:27.122687+00:00"
+  ],
+  "selection": {
+    "ph:30": {
+      "parameter": "ph",
+      "horizon": 30,
+      "kind": "hist_residual",
+      "algorithm": "hist_residual",
+      "residual": true,
+      "shrink": 1.0,
+      "band": {
+        "method": "fixed",
+        "calibration_tail_coverage": 0.8717139852786541,
+        "tail_mean_width": 0.3478139159235081,
+        "floor": 0.017457345976519788,
+        "radius": 0.19522425357363637
+      },
+      "change_cutoff": 0.10999999999999943,
+      "validation_skill_pct": 6.352579767962537,
+      "tds_variant": "none",
+      "readiness": "experimental"
+    },
+    "ph:60": {
+      "parameter": "ph",
+      "horizon": 60,
+      "kind": "persistence",
+      "algorithm": "persistence",
+      "residual": false,
+      "shrink": 1.0,
+      "band": {
+        "method": "volatility_scaled",
+        "calibration_tail_coverage": 0.865323435843054,
+        "tail_mean_width": 0.5884413907077285,
+        "floor": 0.017674302033857187,
+        "radius": 0.13333333333333344
+      },
+      "change_cutoff": 0.16000000000000014,
+      "validation_skill_pct": 0.0,
+      "tds_variant": "not_used",
+      "readiness": "baseline_only"
+    },
+    "ph:120": {
+      "parameter": "ph",
+      "horizon": 120,
+      "kind": "persistence",
+      "algorithm": "persistence",
+      "residual": false,
+      "shrink": 1.0,
+      "band": {
+        "method": "volatility_scaled",
+        "calibration_tail_coverage": 0.9558665231431647,
+        "tail_mean_width": 1.4554725690020944,
+        "floor": 0.017620313848617952,
+        "radius": 0.24495352300995712
+      },
+      "change_cutoff": 0.2400000000000002,
+      "validation_skill_pct": 0.0,
+      "tds_variant": "not_used",
+      "readiness": "baseline_only"
+    },
+    "temperature:30": {
+      "parameter": "temperature",
+      "horizon": 30,
+      "kind": "hist_residual",
+      "algorithm": "hist_residual",
+      "residual": true,
+      "shrink": 1.0,
+      "band": {
+        "method": "volatility_scaled",
+        "calibration_tail_coverage": 0.9579390115667719,
+        "tail_mean_width": 0.36363730849387255,
+        "floor": 0.03518657752743754,
+        "radius": 0.09982020615907088
+      },
+      "change_cutoff": 0.10000000000000142,
+      "validation_skill_pct": 31.06925675797006,
+      "tds_variant": "none",
+      "readiness": "experimental"
+    },
+    "temperature:60": {
+      "parameter": "temperature",
+      "horizon": 60,
+      "kind": "hist_residual",
+      "algorithm": "hist_residual",
+      "residual": true,
+      "shrink": 1.0,
+      "band": {
+        "method": "fixed",
+        "calibration_tail_coverage": 0.9130434782608695,
+        "tail_mean_width": 0.26083883762186133,
+        "floor": 0.03518657752742316,
+        "radius": 0.12848786263255718
+      },
+      "change_cutoff": 0.1999999999999993,
+      "validation_skill_pct": 48.939304622041675,
+      "tds_variant": "none",
+      "readiness": "experimental"
+    },
+    "temperature:120": {
+      "parameter": "temperature",
+      "horizon": 120,
+      "kind": "hist_residual",
+      "algorithm": "hist_residual",
+      "residual": true,
+      "shrink": 1.0,
+      "band": {
+        "method": "fixed",
+        "calibration_tail_coverage": 0.8966630785791173,
+        "tail_mean_width": 0.4307150255823302,
+        "floor": 0.02581988897473907,
+        "radius": 0.21556626008669255
+      },
+      "change_cutoff": 0.3999999999999986,
+      "validation_skill_pct": 62.23205499862402,
+      "tds_variant": "history",
+      "readiness": "experimental"
+    },
+    "turbidity:30": {
+      "parameter": "turbidity",
+      "horizon": 30,
+      "kind": "median",
+      "algorithm": "median",
+      "residual": false,
+      "shrink": 1.0,
+      "band": {
+        "method": "volatility_scaled",
+        "calibration_tail_coverage": 0.9768664563617245,
+        "tail_mean_width": 1.6900624205704422,
+        "floor": 0.35485053091016727,
+        "radius": 0.4134613934266876
+      },
+      "change_cutoff": 0.56,
+      "validation_skill_pct": 15.867177537457236,
+      "tds_variant": "not_used",
+      "readiness": "baseline_only"
+    },
+    "turbidity:60": {
+      "parameter": "turbidity",
+      "horizon": 60,
+      "kind": "median",
+      "algorithm": "median",
+      "residual": false,
+      "shrink": 1.0,
+      "band": {
+        "method": "volatility_scaled",
+        "calibration_tail_coverage": 0.9766702014846236,
+        "tail_mean_width": 1.9562224299112636,
+        "floor": 0.36516122727839373,
+        "radius": 0.49948619582629594
+      },
+      "change_cutoff": 0.7899999999999999,
+      "validation_skill_pct": 14.799845215098117,
+      "tds_variant": "not_used",
+      "readiness": "baseline_only"
+    },
+    "turbidity:120": {
+      "parameter": "turbidity",
+      "horizon": 120,
+      "kind": "median",
+      "algorithm": "median",
+      "residual": false,
+      "shrink": 1.0,
+      "band": {
+        "method": "volatility_scaled",
+        "calibration_tail_coverage": 0.9687836383207751,
+        "tail_mean_width": 2.311636352869226,
+        "floor": 0.3671926506782134,
+        "radius": 0.5997091066254451
+      },
+      "change_cutoff": 1.17,
+      "validation_skill_pct": 11.478532451744572,
+      "tds_variant": "not_used",
+      "readiness": "baseline_only"
+    },
+    "tds:30": {
+      "parameter": "tds",
+      "horizon": 30,
+      "kind": "persistence",
+      "algorithm": "persistence",
+      "residual": false,
+      "shrink": 1.0,
+      "band": {
+        "method": "fixed",
+        "calibration_tail_coverage": 0.9652996845425867,
+        "tail_mean_width": 2.0,
+        "floor": 0.4577377082170692,
+        "radius": 1.0
+      },
+      "change_cutoff": 1.0,
+      "validation_skill_pct": 0.0,
+      "tds_variant": "not_used",
+      "readiness": "baseline_only"
+    },
+    "tds:60": {
+      "parameter": "tds",
+      "horizon": 60,
+      "kind": "persistence",
+      "algorithm": "persistence",
+      "residual": false,
+      "shrink": 1.0,
+      "band": {
+        "method": "fixed",
+        "calibration_tail_coverage": 0.9809119830328739,
+        "tail_mean_width": 6.0,
+        "floor": 0.4577377082170692,
+        "radius": 2.0
+      },
+      "change_cutoff": 1.0,
+      "validation_skill_pct": 0.0,
+      "tds_variant": "not_used",
+      "readiness": "baseline_only"
+    },
+    "tds:120": {
+      "parameter": "tds",
+      "horizon": 120,
+      "kind": "hist_residual",
+      "algorithm": "hist_residual",
+      "residual": true,
+      "shrink": 1.0,
+      "band": {
+        "method": "fixed",
+        "calibration_tail_coverage": 0.9386437029063509,
+        "tail_mean_width": 8.203737254429143,
+        "floor": 0.4577377082170692,
+        "radius": 3.187404102206642
+      },
+      "change_cutoff": 2.0,
+      "validation_skill_pct": 6.351985595770426,
+      "tds_variant": "history",
+      "readiness": "experimental"
+    }
+  },
+  "old_holdout": "PREVIOUSLY_OBSERVED_BENCHMARK_ONLY"
+}

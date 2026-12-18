@@ -1,0 +1,1938 @@
+{
+  "scope": "PREVIOUSLY_OBSERVED_BENCHMARK",
+  "targets": [
+    {
+      "parameter": "ph",
+      "horizon": 30,
+      "status": "experimental",
+      "algorithm": "proximity_rule",
+      "feasibility": {
+        "positive": 149,
+        "negative": 2394,
+        "unknown": 1347,
+        "positive_ratio": 0.05859221392056626,
+        "independent_episode_clusters": 9,
+        "clusters_total": 9,
+        "episode_durations_minutes": [
+          302.3902034,
+          69.29492610000001,
+          201.59191235,
+          73.49699735,
+          359.0891916,
+          107.0997843,
+          506.09560401666664,
+          766.48694795,
+          457.78918551666663
+        ],
+        "calendar_days": 6
+      },
+      "metrics": {
+        "precision": 0.30659025787965616,
+        "recall": 0.7925925925925926,
+        "f1": 0.44214876033057854,
+        "pr_auc": 0.48011440789087123,
+        "roc_auc": 0.9010444351191308,
+        "brier": null,
+        "confusion_matrix": [
+          [
+            2141,
+            242
+          ],
+          [
+            28,
+            107
+          ]
+        ],
+        "false_alert_episodes_per_observed_day": 4.0,
+        "independent_events": 9,
+        "event_recall": 1.0,
+        "maximum_lead_by_detected_event_minutes": [
+          12.601497333333333,
+          29.398158983333335,
+          29.399449483333335,
+          27.30100871666667,
+          29.39831965,
+          29.40071375,
+          29.40087618333333,
+          2.0998735666666666,
+          2.0987620833333334
+        ],
+        "median_lead_minutes": 29.398158983333335,
+        "reliability": {
+          "observed": [
+            0.005893909626719057,
+            0.003913894324853229,
+            0.015655577299412915,
+            0.021442495126705652,
+            0.23417721518987342
+          ],
+          "predicted": [
+            0.5925081859855902,
+            0.67655577299413,
+            0.7877495107632078,
+            0.8803898635477576,
+            0.9663291139240521
+          ]
+        }
+      },
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": "RULE_SCORE",
+      "baselines": {
+        "historical_rate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pr_auc": 0.05361397934868944,
+          "roc_auc": 0.5,
+          "brier": 0.051162839373306346,
+          "confusion_matrix": [
+            [
+              2383,
+              0
+            ],
+            [
+              135,
+              0
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.0,
+          "independent_events": 9,
+          "event_recall": 0.0,
+          "maximum_lead_by_detected_event_minutes": [],
+          "median_lead_minutes": null,
+          "reliability": {
+            "observed": [
+              0.05361397934868944
+            ],
+            "predicted": [
+              0.03303926656287961
+            ]
+          }
+        },
+        "proximity_rule": {
+          "precision": 0.05361397934868944,
+          "recall": 1.0,
+          "f1": 0.1017715793441387,
+          "pr_auc": 0.48011440789087123,
+          "roc_auc": 0.9010444351191308,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              0,
+              2383
+            ],
+            [
+              0,
+              135
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 1.3333333333333333,
+          "independent_events": 9,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            29.398158983333335,
+            29.399449483333335,
+            27.30100871666667,
+            29.39831965,
+            29.40071375,
+            29.40087618333333,
+            29.397622883333334,
+            29.402050366666668
+          ],
+          "median_lead_minutes": 29.39831965,
+          "reliability": null
+        },
+        "trend_rule": {
+          "precision": 0.3904761904761905,
+          "recall": 0.6074074074074074,
+          "f1": 0.4753623188405797,
+          "pr_auc": 0.25822658166317153,
+          "roc_auc": 0.7768468006403382,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              2255,
+              128
+            ],
+            [
+              53,
+              82
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 5.666666666666667,
+          "independent_events": 9,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            29.398158983333335,
+            6.29920115,
+            27.30100871666667,
+            29.39831965,
+            25.196418883333333,
+            23.09846578333333,
+            29.397622883333334,
+            21.00175031666667
+          ],
+          "median_lead_minutes": 25.196418883333333,
+          "reliability": null
+        },
+        "forecast_grid_rule": {
+          "precision": 0.6607142857142857,
+          "recall": 0.5481481481481482,
+          "f1": 0.5991902834008097,
+          "pr_auc": 0.38639488802316446,
+          "roc_auc": 0.7661009309771375,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              2345,
+              38
+            ],
+            [
+              61,
+              74
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 2.0,
+          "independent_events": 9,
+          "event_recall": 0.7777777777777778,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            10.497449216666666,
+            25.201490466666666,
+            8.399999966666666,
+            29.39831965,
+            29.40071375,
+            23.09846578333333
+          ],
+          "median_lead_minutes": 23.09846578333333,
+          "reliability": null
+        }
+      },
+      "raw_brier_diagnostic": null
+    },
+    {
+      "parameter": "ph",
+      "horizon": 60,
+      "status": "experimental",
+      "algorithm": "proximity_rule",
+      "feasibility": {
+        "positive": 272,
+        "negative": 2271,
+        "unknown": 1347,
+        "positive_ratio": 0.10696028313016123,
+        "independent_episode_clusters": 9,
+        "clusters_total": 9,
+        "episode_durations_minutes": [
+          302.3902034,
+          69.29492610000001,
+          201.59191235,
+          73.49699735,
+          359.0891916,
+          107.0997843,
+          506.09560401666664,
+          766.48694795,
+          457.78918551666663
+        ],
+        "calendar_days": 6
+      },
+      "metrics": {
+        "precision": 0.17180984153461218,
+        "recall": 0.8340080971659919,
+        "f1": 0.28492392807745504,
+        "pr_auc": 0.4828422246396125,
+        "roc_auc": 0.8151878018387093,
+        "brier": null,
+        "confusion_matrix": [
+          [
+            1278,
+            993
+          ],
+          [
+            41,
+            206
+          ]
+        ],
+        "false_alert_episodes_per_observed_day": 5.333333333333333,
+        "independent_events": 9,
+        "event_recall": 1.0,
+        "maximum_lead_by_detected_event_minutes": [
+          12.601497333333333,
+          46.20349073333333,
+          58.799856016666666,
+          58.799722716666665,
+          58.79178728333333,
+          58.79630778333333,
+          58.79679698333334,
+          29.397622883333334,
+          14.702017916666668
+        ],
+        "median_lead_minutes": 58.79178728333333,
+        "reliability": {
+          "observed": [
+            0.03929273084479371,
+            0.025440313111545987,
+            0.029354207436399216,
+            0.05263157894736842,
+            0.3628691983122363
+          ],
+          "predicted": [
+            0.5925081859855902,
+            0.67655577299413,
+            0.7877495107632078,
+            0.8803898635477576,
+            0.9663291139240521
+          ]
+        }
+      },
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": "RULE_SCORE",
+      "baselines": {
+        "historical_rate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pr_auc": 0.09809372517871326,
+          "roc_auc": 0.5,
+          "brier": 0.08977016622870239,
+          "confusion_matrix": [
+            [
+              2271,
+              0
+            ],
+            [
+              247,
+              0
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.0,
+          "independent_events": 9,
+          "event_recall": 0.0,
+          "maximum_lead_by_detected_event_minutes": [],
+          "median_lead_minutes": null,
+          "reliability": {
+            "observed": [
+              0.09809372517871326
+            ],
+            "predicted": [
+              0.06205458021901442
+            ]
+          }
+        },
+        "proximity_rule": {
+          "precision": 0.09809372517871326,
+          "recall": 1.0,
+          "f1": 0.1786618444846293,
+          "pr_auc": 0.4828422246396125,
+          "roc_auc": 0.8151878018387093,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              0,
+              2271
+            ],
+            [
+              0,
+              247
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 1.3333333333333333,
+          "independent_events": 9,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            58.802869216666664,
+            58.799856016666666,
+            58.799722716666665,
+            58.79178728333333,
+            58.79630778333333,
+            58.79679698333334,
+            58.7971105,
+            58.804185866666664
+          ],
+          "median_lead_minutes": 58.7971105,
+          "reliability": null
+        },
+        "trend_rule": {
+          "precision": 0.40561224489795916,
+          "recall": 0.6437246963562753,
+          "f1": 0.49765258215962443,
+          "pr_auc": 0.29605099090891607,
+          "roc_auc": 0.7705633609478426,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              2038,
+              233
+            ],
+            [
+              88,
+              159
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 9.166666666666666,
+          "independent_events": 9,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            58.802869216666664,
+            58.799856016666666,
+            50.39977355,
+            58.79178728333333,
+            52.500301666666665,
+            44.10095521666666,
+            58.7971105,
+            31.504006383333333
+          ],
+          "median_lead_minutes": 52.500301666666665,
+          "reliability": null
+        },
+        "forecast_grid_rule": {
+          "precision": 0.7678571428571429,
+          "recall": 0.3481781376518219,
+          "f1": 0.479108635097493,
+          "pr_auc": 0.33129070461330823,
+          "roc_auc": 0.668364718319526,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              2245,
+              26
+            ],
+            [
+              161,
+              86
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 1.1666666666666667,
+          "independent_events": 9,
+          "event_recall": 0.7777777777777778,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            10.497449216666666,
+            58.799856016666666,
+            8.399999966666666,
+            31.497697183333333,
+            29.40071375,
+            42.00139206666667
+          ],
+          "median_lead_minutes": 29.40071375,
+          "reliability": null
+        }
+      },
+      "raw_brier_diagnostic": null
+    },
+    {
+      "parameter": "ph",
+      "horizon": 120,
+      "status": "experimental",
+      "algorithm": "random_forest",
+      "feasibility": {
+        "positive": 498,
+        "negative": 2045,
+        "unknown": 1347,
+        "positive_ratio": 0.19583169484860402,
+        "independent_episode_clusters": 9,
+        "clusters_total": 9,
+        "episode_durations_minutes": [
+          302.3902034,
+          69.29492610000001,
+          201.59191235,
+          73.49699735,
+          359.0891916,
+          107.0997843,
+          506.09560401666664,
+          766.48694795,
+          457.78918551666663
+        ],
+        "calendar_days": 6
+      },
+      "metrics": {
+        "precision": 0.14398513701811425,
+        "recall": 0.6553911205073996,
+        "f1": 0.2361005331302361,
+        "pr_auc": 0.19921260504714455,
+        "roc_auc": 0.4383764867645007,
+        "brier": null,
+        "confusion_matrix": [
+          [
+            202,
+            1843
+          ],
+          [
+            163,
+            310
+          ]
+        ],
+        "false_alert_episodes_per_observed_day": 3.5,
+        "independent_events": 9,
+        "event_recall": 1.0,
+        "maximum_lead_by_detected_event_minutes": [
+          12.601497333333333,
+          27.304246550000002,
+          119.70081038333333,
+          115.49632116666666,
+          119.69813128333334,
+          119.69829336666666,
+          115.49839683333333,
+          119.69448860000001,
+          69.30395401666667
+        ],
+        "median_lead_minutes": 115.49839683333333,
+        "reliability": {
+          "observed": [
+            0.37896825396825395,
+            0.10714285714285714,
+            0.07952286282306163,
+            0.10536779324055666,
+            0.26785714285714285
+          ],
+          "predicted": [
+            0.30405964203868713,
+            0.441452482238307,
+            0.5277692947498647,
+            0.5746059358886962,
+            0.6366804808090989
+          ]
+        }
+      },
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": "RAW_SCORE_NOT_CALIBRATED",
+      "baselines": {
+        "historical_rate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pr_auc": 0.18784749801429707,
+          "roc_auc": 0.5,
+          "brier": 0.15722146098498155,
+          "confusion_matrix": [
+            [
+              2045,
+              0
+            ],
+            [
+              473,
+              0
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.0,
+          "independent_events": 9,
+          "event_recall": 0.0,
+          "maximum_lead_by_detected_event_minutes": [],
+          "median_lead_minutes": null,
+          "reliability": {
+            "observed": [
+              0.18784749801429707
+            ],
+            "predicted": [
+              0.11957857769973565
+            ]
+          }
+        },
+        "proximity_rule": {
+          "precision": 0.18784749801429707,
+          "recall": 1.0,
+          "f1": 0.3162821798729522,
+          "pr_auc": 0.5598639265451902,
+          "roc_auc": 0.7626382090076864,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              0,
+              2045
+            ],
+            [
+              0,
+              473
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 1.1666666666666667,
+          "independent_events": 9,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            119.70253129999999,
+            119.70081038333333,
+            119.68504458333334,
+            119.69813128333334,
+            119.69829336666666,
+            115.49839683333333,
+            119.69448860000001,
+            119.69844966666666
+          ],
+          "median_lead_minutes": 119.69813128333334,
+          "reliability": null
+        },
+        "trend_rule": {
+          "precision": 0.4821150855365474,
+          "recall": 0.6553911205073996,
+          "f1": 0.5555555555555556,
+          "pr_auc": 0.380707861929514,
+          "roc_auc": 0.7462774673441643,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              1712,
+              333
+            ],
+            [
+              163,
+              310
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 12.0,
+          "independent_events": 9,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            119.70253129999999,
+            113.40174698333334,
+            119.68504458333334,
+            119.69813128333334,
+            115.49585376666667,
+            102.89840066666667,
+            119.69448860000001,
+            100.80207026666668
+          ],
+          "median_lead_minutes": 115.49585376666667,
+          "reliability": null
+        },
+        "forecast_grid_rule": {
+          "precision": 0.9285714285714286,
+          "recall": 0.21987315010570824,
+          "f1": 0.35555555555555557,
+          "pr_auc": 0.35071280198457544,
+          "roc_auc": 0.6079805848328053,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              2037,
+              8
+            ],
+            [
+              369,
+              104
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.5,
+          "independent_events": 9,
+          "event_recall": 0.7777777777777778,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            10.497449216666666,
+            84.00050586666666,
+            8.399999966666666,
+            31.497697183333333,
+            29.40071375,
+            115.49839683333333
+          ],
+          "median_lead_minutes": 29.40071375,
+          "reliability": null
+        }
+      },
+      "raw_brier_diagnostic": 0.2756970615614614
+    },
+    {
+      "parameter": "temperature",
+      "horizon": 30,
+      "status": "experimental",
+      "algorithm": "random_forest",
+      "feasibility": {
+        "positive": 96,
+        "negative": 1686,
+        "unknown": 2108,
+        "positive_ratio": 0.05387205387205387,
+        "independent_episode_clusters": 6,
+        "clusters_total": 6,
+        "episode_durations_minutes": [
+          451.49271373333335,
+          863.08108165,
+          1064.6783778333333,
+          947.0794423333333,
+          392.69400563333335,
+          682.4881346333333
+        ],
+        "calendar_days": 6
+      },
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.610745616821127,
+        "roc_auc": 0.9251251005833836,
+        "brier": null,
+        "confusion_matrix": [
+          [
+            1657,
+            0
+          ],
+          [
+            96,
+            0
+          ]
+        ],
+        "false_alert_episodes_per_observed_day": 0.0,
+        "independent_events": 6,
+        "event_recall": 0.0,
+        "maximum_lead_by_detected_event_minutes": [],
+        "median_lead_minutes": null,
+        "reliability": {
+          "observed": [
+            0.005025125628140704,
+            0.0,
+            0.002849002849002849,
+            0.04,
+            0.22507122507122507
+          ],
+          "predicted": [
+            0.0,
+            0.0047425241749107705,
+            0.022470784214267722,
+            0.06932309180866089,
+            0.37270382212434416
+          ]
+        }
+      },
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": "RAW_SCORE_NOT_CALIBRATED",
+      "baselines": {
+        "historical_rate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pr_auc": 0.05476326297775243,
+          "roc_auc": 0.5,
+          "brier": 0.051946172242985034,
+          "confusion_matrix": [
+            [
+              1657,
+              0
+            ],
+            [
+              96,
+              0
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.0,
+          "independent_events": 6,
+          "event_recall": 0.0,
+          "maximum_lead_by_detected_event_minutes": [],
+          "median_lead_minutes": null,
+          "reliability": {
+            "observed": [
+              0.05476326297775243
+            ],
+            "predicted": [
+              0.041275333662876265
+            ]
+          }
+        },
+        "proximity_rule": {
+          "precision": 0.05476326297775243,
+          "recall": 1.0,
+          "f1": 0.10383991346673878,
+          "pr_auc": 0.318434618793358,
+          "roc_auc": 0.8711401126533896,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              0,
+              1657
+            ],
+            [
+              0,
+              96
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 1.1666666666666667,
+          "independent_events": 6,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            29.398584516666666,
+            29.40472825,
+            29.404060816666668,
+            29.39925261666667,
+            29.39911415,
+            29.39650675
+          ],
+          "median_lead_minutes": 29.399183383333334,
+          "reliability": null
+        },
+        "trend_rule": {
+          "precision": 0.828125,
+          "recall": 0.5520833333333334,
+          "f1": 0.6625,
+          "pr_auc": 0.4817233886254516,
+          "roc_auc": 0.7727224150070409,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              1646,
+              11
+            ],
+            [
+              43,
+              53
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.6666666666666666,
+          "independent_events": 6,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            23.094827300000002,
+            14.705806616666667,
+            18.90466715,
+            23.099188299999998,
+            12.597060766666667,
+            25.19646768333333
+          ],
+          "median_lead_minutes": 20.999747225,
+          "reliability": null
+        },
+        "forecast_grid_rule": {
+          "precision": 1.0,
+          "recall": 0.4166666666666667,
+          "f1": 0.5882352941176471,
+          "pr_auc": 0.44861190340368895,
+          "roc_auc": 0.7083333333333334,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              1657,
+              0
+            ],
+            [
+              56,
+              40
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.0,
+          "independent_events": 6,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.599254916666666,
+            14.705806616666667,
+            18.90466715,
+            23.099188299999998,
+            12.597060766666667,
+            2.0995252833333335
+          ],
+          "median_lead_minutes": 13.652530766666667,
+          "reliability": null
+        }
+      },
+      "raw_brier_diagnostic": 0.035825422238249666
+    },
+    {
+      "parameter": "temperature",
+      "horizon": 60,
+      "status": "experimental",
+      "algorithm": "random_forest",
+      "feasibility": {
+        "positive": 180,
+        "negative": 1588,
+        "unknown": 2122,
+        "positive_ratio": 0.10180995475113122,
+        "independent_episode_clusters": 6,
+        "clusters_total": 6,
+        "episode_durations_minutes": [
+          451.49271373333335,
+          863.08108165,
+          1064.6783778333333,
+          947.0794423333333,
+          392.69400563333335,
+          682.4881346333333
+        ],
+        "calendar_days": 6
+      },
+      "metrics": {
+        "precision": 0.6962962962962963,
+        "recall": 0.5222222222222223,
+        "f1": 0.5968253968253968,
+        "pr_auc": 0.6475692363355172,
+        "roc_auc": 0.8219424844986102,
+        "brier": null,
+        "confusion_matrix": [
+          [
+            1518,
+            41
+          ],
+          [
+            86,
+            94
+          ]
+        ],
+        "false_alert_episodes_per_observed_day": 0.5,
+        "independent_events": 6,
+        "event_recall": 0.6666666666666666,
+        "maximum_lead_by_detected_event_minutes": [
+          58.80443541666667,
+          58.8030083,
+          20.99890285,
+          58.79894443333333
+        ],
+        "median_lead_minutes": 58.80097636666667,
+        "reliability": {
+          "observed": [
+            0.025423728813559324,
+            0.03188405797101449,
+            0.06686046511627906,
+            0.005698005698005698,
+            0.391304347826087
+          ],
+          "predicted": [
+            0.00011873248079988062,
+            0.004727227070142296,
+            0.024340752998581898,
+            0.12638042744399075,
+            0.4575093278957243
+          ]
+        }
+      },
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": "RAW_SCORE_NOT_CALIBRATED",
+      "baselines": {
+        "historical_rate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pr_auc": 0.10350776308223117,
+          "roc_auc": 0.5,
+          "brier": 0.09322280759880187,
+          "confusion_matrix": [
+            [
+              1559,
+              0
+            ],
+            [
+              180,
+              0
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.0,
+          "independent_events": 6,
+          "event_recall": 0.0,
+          "maximum_lead_by_detected_event_minutes": [],
+          "median_lead_minutes": null,
+          "reliability": {
+            "observed": [
+              0.10350776308223117
+            ],
+            "predicted": [
+              0.08279782501236058
+            ]
+          }
+        },
+        "proximity_rule": {
+          "precision": 0.10350776308223117,
+          "recall": 1.0,
+          "f1": 0.18759770713913496,
+          "pr_auc": 0.34097700673427034,
+          "roc_auc": 0.808033996151379,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              0,
+              1559
+            ],
+            [
+              0,
+              180
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 1.1666666666666667,
+          "independent_events": 6,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            58.79721346666667,
+            58.80443541666667,
+            58.8030083,
+            58.799952999999995,
+            58.79894443333333,
+            58.7951611
+          ],
+          "median_lead_minutes": 58.79944871666666,
+          "reliability": null
+        },
+        "trend_rule": {
+          "precision": 0.7025316455696202,
+          "recall": 0.6166666666666667,
+          "f1": 0.6568047337278107,
+          "pr_auc": 0.4729058239494544,
+          "roc_auc": 0.793259568099209,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              1512,
+              47
+            ],
+            [
+              69,
+              111
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 1.3333333333333333,
+          "independent_events": 6,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            25.1983192,
+            52.506943549999995,
+            58.8030083,
+            23.099188299999998,
+            46.19661841666667,
+            54.59677543333333
+          ],
+          "median_lead_minutes": 49.35178098333333,
+          "reliability": null
+        },
+        "forecast_grid_rule": {
+          "precision": 0.7720588235294118,
+          "recall": 0.5833333333333334,
+          "f1": 0.6645569620253164,
+          "pr_auc": 0.4934958816764199,
+          "roc_auc": 0.7817243959803294,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              1528,
+              31
+            ],
+            [
+              75,
+              105
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.8333333333333334,
+          "independent_events": 6,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            23.094827300000002,
+            52.506943549999995,
+            58.8030083,
+            31.494947,
+            58.79894443333333,
+            4.1998444
+          ],
+          "median_lead_minutes": 42.000945275,
+          "reliability": null
+        }
+      },
+      "raw_brier_diagnostic": 0.06093553282149939
+    },
+    {
+      "parameter": "temperature",
+      "horizon": 120,
+      "status": "experimental",
+      "algorithm": "random_forest",
+      "feasibility": {
+        "positive": 354,
+        "negative": 1385,
+        "unknown": 2151,
+        "positive_ratio": 0.20356526739505462,
+        "independent_episode_clusters": 6,
+        "clusters_total": 6,
+        "episode_durations_minutes": [
+          451.49271373333335,
+          863.08108165,
+          1064.6783778333333,
+          947.0794423333333,
+          392.69400563333335,
+          682.4881346333333
+        ],
+        "calendar_days": 6
+      },
+      "metrics": {
+        "precision": 0.7186440677966102,
+        "recall": 0.5988700564971752,
+        "f1": 0.6533127889060092,
+        "pr_auc": 0.5416330869775474,
+        "roc_auc": 0.7262428545239404,
+        "brier": null,
+        "confusion_matrix": [
+          [
+            1273,
+            83
+          ],
+          [
+            142,
+            212
+          ]
+        ],
+        "false_alert_episodes_per_observed_day": 1.0,
+        "independent_events": 6,
+        "event_recall": 0.8333333333333334,
+        "maximum_lead_by_detected_event_minutes": [
+          119.7007818,
+          119.70386993333334,
+          63.00055485,
+          119.6958453,
+          16.7950232
+        ],
+        "median_lead_minutes": 119.6958453,
+        "reliability": {
+          "observed": [
+            0.23478260869565218,
+            0.014705882352941176,
+            0.01466275659824047,
+            0.14619883040935672,
+            0.6228070175438597
+          ],
+          "predicted": [
+            0.05728268519265277,
+            0.10540982368343851,
+            0.15075467745025042,
+            0.25122257964654937,
+            0.6938658162678287
+          ]
+        }
+      },
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": "RAW_SCORE_NOT_CALIBRATED",
+      "baselines": {
+        "historical_rate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pr_auc": 0.20701754385964913,
+          "roc_auc": 0.5,
+          "brier": 0.1658975902486719,
+          "confusion_matrix": [
+            [
+              1356,
+              0
+            ],
+            [
+              354,
+              0
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.0,
+          "independent_events": 6,
+          "event_recall": 0.0,
+          "maximum_lead_by_detected_event_minutes": [],
+          "median_lead_minutes": null,
+          "reliability": {
+            "observed": [
+              0.20701754385964913
+            ],
+            "predicted": [
+              0.1653484923381192
+            ]
+          }
+        },
+        "proximity_rule": {
+          "precision": 0.20701754385964913,
+          "recall": 1.0,
+          "f1": 0.3430232558139535,
+          "pr_auc": 0.40243894919570083,
+          "roc_auc": 0.7339393446994318,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              0,
+              1356
+            ],
+            [
+              0,
+              354
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 1.1666666666666667,
+          "independent_events": 6,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            119.69773983333333,
+            119.7007818,
+            119.70386993333334,
+            119.69907061666666,
+            119.6958453,
+            119.69820058333333
+          ],
+          "median_lead_minutes": 119.69863559999999,
+          "reliability": null
+        },
+        "trend_rule": {
+          "precision": 0.7162162162162162,
+          "recall": 0.5988700564971752,
+          "f1": 0.6523076923076923,
+          "pr_auc": 0.511961381542113,
+          "roc_auc": 0.768461576921154,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              1272,
+              84
+            ],
+            [
+              142,
+              212
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 2.0,
+          "independent_events": 6,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            107.09801614999999,
+            98.7034191,
+            119.70386993333334,
+            23.099188299999998,
+            102.8956019,
+            88.16987893333334
+          ],
+          "median_lead_minutes": 100.7995105,
+          "reliability": null
+        },
+        "forecast_grid_rule": {
+          "precision": 0.8085808580858086,
+          "recall": 0.692090395480226,
+          "f1": 0.745814307458143,
+          "pr_auc": 0.6233537359088273,
+          "roc_auc": 0.8246587670616469,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              1298,
+              58
+            ],
+            [
+              109,
+              245
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.8333333333333334,
+          "independent_events": 6,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            31.4970503,
+            119.7007818,
+            119.70386993333334,
+            119.69907061666666,
+            119.6958453,
+            8.399502966666667
+          ],
+          "median_lead_minutes": 119.69745795833333,
+          "reliability": null
+        }
+      },
+      "raw_brier_diagnostic": 0.12356552505299466
+    },
+    {
+      "parameter": "turbidity",
+      "horizon": 30,
+      "status": "insufficient_data",
+      "algorithm": null,
+      "feasibility": {
+        "positive": 14,
+        "negative": 3805,
+        "unknown": 71,
+        "positive_ratio": 0.003665881120712228,
+        "independent_episode_clusters": 1,
+        "clusters_total": 1,
+        "episode_durations_minutes": [
+          107.09548391666667
+        ],
+        "calendar_days": 6
+      },
+      "metrics": null,
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": null
+    },
+    {
+      "parameter": "turbidity",
+      "horizon": 60,
+      "status": "insufficient_data",
+      "algorithm": null,
+      "feasibility": {
+        "positive": 27,
+        "negative": 3778,
+        "unknown": 85,
+        "positive_ratio": 0.00709592641261498,
+        "independent_episode_clusters": 1,
+        "clusters_total": 1,
+        "episode_durations_minutes": [
+          107.09548391666667
+        ],
+        "calendar_days": 6
+      },
+      "metrics": null,
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": null
+    },
+    {
+      "parameter": "turbidity",
+      "horizon": 120,
+      "status": "insufficient_data",
+      "algorithm": null,
+      "feasibility": {
+        "positive": 55,
+        "negative": 3721,
+        "unknown": 114,
+        "positive_ratio": 0.014565677966101694,
+        "independent_episode_clusters": 1,
+        "clusters_total": 1,
+        "episode_durations_minutes": [
+          107.09548391666667
+        ],
+        "calendar_days": 6
+      },
+      "metrics": null,
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": null
+    },
+    {
+      "parameter": "tds",
+      "horizon": 30,
+      "status": "insufficient_data",
+      "algorithm": null,
+      "feasibility": {
+        "positive": 13,
+        "negative": 3549,
+        "unknown": 328,
+        "positive_ratio": 0.0036496350364963502,
+        "independent_episode_clusters": 1,
+        "clusters_total": 1,
+        "episode_durations_minutes": [
+          653.0919858166667
+        ],
+        "calendar_days": 6
+      },
+      "metrics": null,
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": null
+    },
+    {
+      "parameter": "tds",
+      "horizon": 60,
+      "status": "insufficient_data",
+      "algorithm": null,
+      "feasibility": {
+        "positive": 27,
+        "negative": 3521,
+        "unknown": 342,
+        "positive_ratio": 0.007609921082299887,
+        "independent_episode_clusters": 1,
+        "clusters_total": 1,
+        "episode_durations_minutes": [
+          653.0919858166667
+        ],
+        "calendar_days": 6
+      },
+      "metrics": null,
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": null
+    },
+    {
+      "parameter": "tds",
+      "horizon": 120,
+      "status": "insufficient_data",
+      "algorithm": null,
+      "feasibility": {
+        "positive": 56,
+        "negative": 3463,
+        "unknown": 371,
+        "positive_ratio": 0.015913611821540212,
+        "independent_episode_clusters": 1,
+        "clusters_total": 1,
+        "episode_durations_minutes": [
+          653.0919858166667
+        ],
+        "calendar_days": 6
+      },
+      "metrics": null,
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": null
+    },
+    {
+      "parameter": "overall",
+      "horizon": 30,
+      "status": "experimental",
+      "algorithm": "random_forest",
+      "feasibility": {
+        "positive": 106,
+        "negative": 653,
+        "unknown": 3131,
+        "positive_ratio": 0.13965744400527008,
+        "independent_episode_clusters": 7,
+        "clusters_total": 7,
+        "episode_durations_minutes": [
+          655.1836995,
+          201.59191235,
+          863.08108165,
+          73.49699735,
+          2175.5532653333335,
+          999.5826505833334,
+          1600.1735428
+        ],
+        "calendar_days": 6
+      },
+      "metrics": {
+        "precision": 1.0,
+        "recall": 0.010869565217391304,
+        "f1": 0.021505376344086023,
+        "pr_auc": 0.3629216686231892,
+        "roc_auc": 0.6672253826357849,
+        "brier": null,
+        "confusion_matrix": [
+          [
+            642,
+            0
+          ],
+          [
+            91,
+            1
+          ]
+        ],
+        "false_alert_episodes_per_observed_day": 0.0,
+        "independent_events": 7,
+        "event_recall": 0.14285714285714285,
+        "maximum_lead_by_detected_event_minutes": [
+          6.302198616666667
+        ],
+        "median_lead_minutes": 6.302198616666667,
+        "reliability": {
+          "observed": [
+            0.013605442176870748,
+            0.12244897959183673,
+            0.1780821917808219,
+            0.09523809523809523,
+            0.21768707482993196
+          ],
+          "predicted": [
+            0.23225135801830193,
+            0.36505261811598455,
+            0.4265601002620529,
+            0.48387296894059617,
+            0.6321100216460922
+          ]
+        }
+      },
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": "RAW_SCORE_NOT_CALIBRATED",
+      "baselines": {
+        "historical_rate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pr_auc": 0.12534059945504086,
+          "roc_auc": 0.5,
+          "brier": 0.11296321105779715,
+          "confusion_matrix": [
+            [
+              642,
+              0
+            ],
+            [
+              92,
+              0
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.0,
+          "independent_events": 7,
+          "event_recall": 0.0,
+          "maximum_lead_by_detected_event_minutes": [],
+          "median_lead_minutes": null,
+          "reliability": {
+            "observed": [
+              0.12534059945504086
+            ],
+            "predicted": [
+              0.0676095205243193
+            ]
+          }
+        },
+        "proximity_rule": {
+          "precision": 0.12534059945504086,
+          "recall": 1.0,
+          "f1": 0.22276029055690072,
+          "pr_auc": 0.3180351758372658,
+          "roc_auc": 0.7586516321278612,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              0,
+              642
+            ],
+            [
+              0,
+              92
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 1.2,
+          "independent_events": 7,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            29.399449483333335,
+            29.40472825,
+            27.30100871666667,
+            29.404060816666668,
+            29.40087618333333,
+            29.397622883333334
+          ],
+          "median_lead_minutes": 29.399449483333335,
+          "reliability": null
+        },
+        "trend_rule": {
+          "precision": 0.5086206896551724,
+          "recall": 0.6413043478260869,
+          "f1": 0.5673076923076923,
+          "pr_auc": 0.37113978773555995,
+          "roc_auc": 0.7762596505485575,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              585,
+              57
+            ],
+            [
+              33,
+              59
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 3.6,
+          "independent_events": 7,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            6.29920115,
+            14.705806616666667,
+            27.30100871666667,
+            18.90466715,
+            23.09846578333333,
+            29.397622883333334
+          ],
+          "median_lead_minutes": 18.90466715,
+          "reliability": null
+        },
+        "forecast_grid_rule": {
+          "precision": 0.6285714285714286,
+          "recall": 0.4782608695652174,
+          "f1": 0.5432098765432098,
+          "pr_auc": 0.3660162133802698,
+          "roc_auc": 0.718881213598808,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              616,
+              26
+            ],
+            [
+              48,
+              44
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 1.8,
+          "independent_events": 7,
+          "event_recall": 0.8571428571428571,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            25.201490466666666,
+            14.705806616666667,
+            8.399999966666666,
+            18.90466715,
+            23.09846578333333
+          ],
+          "median_lead_minutes": 16.805236883333336,
+          "reliability": null
+        }
+      },
+      "raw_brier_diagnostic": 0.1948146203607419
+    },
+    {
+      "parameter": "overall",
+      "horizon": 60,
+      "status": "experimental",
+      "algorithm": "random_forest",
+      "feasibility": {
+        "positive": 199,
+        "negative": 560,
+        "unknown": 3131,
+        "positive_ratio": 0.2621870882740448,
+        "independent_episode_clusters": 7,
+        "clusters_total": 7,
+        "episode_durations_minutes": [
+          655.1836995,
+          201.59191235,
+          863.08108165,
+          73.49699735,
+          2175.5532653333335,
+          999.5826505833334,
+          1600.1735428
+        ],
+        "calendar_days": 6
+      },
+      "metrics": {
+        "precision": 0.9782608695652174,
+        "recall": 0.25862068965517243,
+        "f1": 0.4090909090909091,
+        "pr_auc": 0.4889454081786973,
+        "roc_auc": 0.5858271756978654,
+        "brier": null,
+        "confusion_matrix": [
+          [
+            559,
+            1
+          ],
+          [
+            129,
+            45
+          ]
+        ],
+        "false_alert_episodes_per_observed_day": 0.2,
+        "independent_events": 7,
+        "event_recall": 0.2857142857142857,
+        "maximum_lead_by_detected_event_minutes": [
+          52.506943549999995,
+          58.8030083
+        ],
+        "median_lead_minutes": 55.654975925,
+        "reliability": {
+          "observed": [
+            0.17006802721088435,
+            0.272108843537415,
+            0.23972602739726026,
+            0.09523809523809523,
+            0.40816326530612246
+          ],
+          "predicted": [
+            0.23443090436770808,
+            0.3518389602726699,
+            0.4134615250358748,
+            0.5294965426948317,
+            0.707186127682245
+          ]
+        }
+      },
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": "RAW_SCORE_NOT_CALIBRATED",
+      "baselines": {
+        "historical_rate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pr_auc": 0.23705722070844687,
+          "roc_auc": 0.5,
+          "brier": 0.1923127437906916,
+          "confusion_matrix": [
+            [
+              560,
+              0
+            ],
+            [
+              174,
+              0
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.0,
+          "independent_events": 7,
+          "event_recall": 0.0,
+          "maximum_lead_by_detected_event_minutes": [],
+          "median_lead_minutes": null,
+          "reliability": {
+            "observed": [
+              0.23705722070844687
+            ],
+            "predicted": [
+              0.13004484304932876
+            ]
+          }
+        },
+        "proximity_rule": {
+          "precision": 0.23705722070844687,
+          "recall": 1.0,
+          "f1": 0.3832599118942731,
+          "pr_auc": 0.4375357071015195,
+          "roc_auc": 0.7062140804597701,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              0,
+              560
+            ],
+            [
+              0,
+              174
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 1.2,
+          "independent_events": 7,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            58.799856016666666,
+            58.80443541666667,
+            58.799722716666665,
+            58.8030083,
+            58.79679698333334,
+            54.59855063333334
+          ],
+          "median_lead_minutes": 58.799722716666665,
+          "reliability": null
+        },
+        "trend_rule": {
+          "precision": 0.5504587155963303,
+          "recall": 0.6896551724137931,
+          "f1": 0.6122448979591837,
+          "pr_auc": 0.4531961827000906,
+          "roc_auc": 0.7573275862068964,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              462,
+              98
+            ],
+            [
+              54,
+              120
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 6.4,
+          "independent_events": 7,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            58.799856016666666,
+            52.506943549999995,
+            50.39977355,
+            58.8030083,
+            44.10095521666666,
+            54.59855063333334
+          ],
+          "median_lead_minutes": 52.506943549999995,
+          "reliability": null
+        },
+        "forecast_grid_rule": {
+          "precision": 0.7131782945736435,
+          "recall": 0.5287356321839081,
+          "f1": 0.6072607260726073,
+          "pr_auc": 0.48879939769464276,
+          "roc_auc": 0.7313321018062398,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              523,
+              37
+            ],
+            [
+              82,
+              92
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 1.4,
+          "independent_events": 7,
+          "event_recall": 0.8571428571428571,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            58.799856016666666,
+            52.506943549999995,
+            8.399999966666666,
+            58.8030083,
+            42.00139206666667
+          ],
+          "median_lead_minutes": 47.254167808333335,
+          "reliability": null
+        }
+      },
+      "raw_brier_diagnostic": 0.22403124317248035
+    },
+    {
+      "parameter": "overall",
+      "horizon": 120,
+      "status": "experimental",
+      "algorithm": "random_forest",
+      "feasibility": {
+        "positive": 329,
+        "negative": 430,
+        "unknown": 3131,
+        "positive_ratio": 0.43346508563899866,
+        "independent_episode_clusters": 7,
+        "clusters_total": 7,
+        "episode_durations_minutes": [
+          655.1836995,
+          201.59191235,
+          863.08108165,
+          73.49699735,
+          2175.5532653333335,
+          999.5826505833334,
+          1600.1735428
+        ],
+        "calendar_days": 6
+      },
+      "metrics": {
+        "precision": 1.0,
+        "recall": 0.06907894736842106,
+        "f1": 0.12923076923076923,
+        "pr_auc": 0.6525384605317623,
+        "roc_auc": 0.6040391676866586,
+        "brier": null,
+        "confusion_matrix": [
+          [
+            430,
+            0
+          ],
+          [
+            283,
+            21
+          ]
+        ],
+        "false_alert_episodes_per_observed_day": 0.0,
+        "independent_events": 7,
+        "event_recall": 0.2857142857142857,
+        "maximum_lead_by_detected_event_minutes": [
+          77.70441095,
+          83.99887716666667
+        ],
+        "median_lead_minutes": 80.85164405833333,
+        "reliability": {
+          "observed": [
+            0.48299319727891155,
+            0.35570469798657717,
+            0.1736111111111111,
+            0.24489795918367346,
+            0.8095238095238095
+          ],
+          "predicted": [
+            0.2898638689279713,
+            0.3970998838746489,
+            0.52375424071025,
+            0.6191371079866592,
+            0.8041868627646817
+          ]
+        }
+      },
+      "threshold_policy": "clarias-and-site-excursion-research-v3",
+      "calibration_status": "RAW_SCORE_NOT_CALIBRATED",
+      "baselines": {
+        "historical_rate": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pr_auc": 0.4141689373297003,
+          "roc_auc": 0.5,
+          "brier": 0.26637344434080673,
+          "confusion_matrix": [
+            [
+              430,
+              0
+            ],
+            [
+              304,
+              0
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.0,
+          "independent_events": 7,
+          "event_recall": 0.0,
+          "maximum_lead_by_detected_event_minutes": [],
+          "median_lead_minutes": null,
+          "reliability": {
+            "observed": [
+              0.4141689373297003
+            ],
+            "predicted": [
+              0.2600896860986575
+            ]
+          }
+        },
+        "proximity_rule": {
+          "precision": 0.4141689373297003,
+          "recall": 1.0,
+          "f1": 0.5857418111753372,
+          "pr_auc": 0.5695971023093621,
+          "roc_auc": 0.6357099143206854,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              0,
+              430
+            ],
+            [
+              0,
+              304
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.6,
+          "independent_events": 7,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            119.70081038333333,
+            119.7007818,
+            119.68504458333334,
+            117.60434278333334,
+            88.20022271666667,
+            62.99631886666667
+          ],
+          "median_lead_minutes": 117.60434278333334,
+          "reliability": null
+        },
+        "trend_rule": {
+          "precision": 0.5977011494252874,
+          "recall": 0.6842105263157895,
+          "f1": 0.6380368098159509,
+          "pr_auc": 0.539743608763523,
+          "roc_auc": 0.679314565483476,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              290,
+              140
+            ],
+            [
+              96,
+              208
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 7.0,
+          "independent_events": 7,
+          "event_recall": 1.0,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            113.40174698333334,
+            98.7034191,
+            119.68504458333334,
+            117.60434278333334,
+            67.19826423333333,
+            62.99631886666667
+          ],
+          "median_lead_minutes": 98.7034191,
+          "reliability": null
+        },
+        "forecast_grid_rule": {
+          "precision": 0.930635838150289,
+          "recall": 0.5296052631578947,
+          "f1": 0.6750524109014675,
+          "pr_auc": 0.6876925262511305,
+          "roc_auc": 0.7508491432068543,
+          "brier": null,
+          "confusion_matrix": [
+            [
+              418,
+              12
+            ],
+            [
+              143,
+              161
+            ]
+          ],
+          "false_alert_episodes_per_observed_day": 0.2,
+          "independent_events": 7,
+          "event_recall": 0.8571428571428571,
+          "maximum_lead_by_detected_event_minutes": [
+            12.601497333333333,
+            84.00050586666666,
+            119.7007818,
+            8.399999966666666,
+            117.60434278333334,
+            86.10020316666667
+          ],
+          "median_lead_minutes": 85.05035451666666,
+          "reliability": null
+        }
+      },
+      "raw_brier_diagnostic": 0.24717682335991545
+    }
+  ]
+}

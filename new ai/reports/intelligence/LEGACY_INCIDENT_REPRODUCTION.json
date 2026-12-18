@@ -1,0 +1,1842 @@
+{
+  "provenance": "CONTROLLED_FIXTURES_EXECUTED_USING_PINNED_PROD_TYPESCRIPT; NOT_AN_INCIDENT_CAPTURE",
+  "prod_commit": "7579788bf420c4bc2dced4230f518e939e4721d8",
+  "inputs": {
+    "seeded_thresholds": {
+      "ph_min": 6.5,
+      "ph_max": 8.5,
+      "temp_min": 26,
+      "temp_max": 32,
+      "turbidity_max": 8,
+      "tds_max": 500
+    },
+    "stable": [
+      {
+        "poolId": "audit-controlled-fixture",
+        "timestamp": "2026-12-19T02:35:00.000Z",
+        "ph": 6.73,
+        "temperature": 29.7,
+        "turbidity": 3,
+        "tds": 324
+      },
+      {
+        "poolId": "audit-controlled-fixture",
+        "timestamp": "2026-12-19T02:40:00.000Z",
+        "ph": 6.73,
+        "temperature": 29.7,
+        "turbidity": 3,
+        "tds": 324
+      },
+      {
+        "poolId": "audit-controlled-fixture",
+        "timestamp": "2026-12-19T02:45:00.000Z",
+        "ph": 6.73,
+        "temperature": 29.7,
+        "turbidity": 3,
+        "tds": 324
+      },
+      {
+        "poolId": "audit-controlled-fixture",
+        "timestamp": "2026-12-19T02:50:00.000Z",
+        "ph": 6.73,
+        "temperature": 29.7,
+        "turbidity": 3,
+        "tds": 324
+      },
+      {
+        "poolId": "audit-controlled-fixture",
+        "timestamp": "2026-12-19T02:55:00.000Z",
+        "ph": 6.73,
+        "temperature": 29.7,
+        "turbidity": 3,
+        "tds": 324
+      },
+      {
+        "poolId": "audit-controlled-fixture",
+        "timestamp": "2026-12-19T03:00:00.000Z",
+        "ph": 6.73,
+        "temperature": 29.7,
+        "turbidity": 3,
+        "tds": 324
+      }
+    ],
+    "synthetic_ph_trend": [
+      {
+        "poolId": "audit-controlled-fixture",
+        "timestamp": "2026-12-19T02:35:00.000Z",
+        "ph": 6.735,
+        "temperature": 29.7,
+        "turbidity": 3,
+        "tds": 324
+      },
+      {
+        "poolId": "audit-controlled-fixture",
+        "timestamp": "2026-12-19T02:40:00.000Z",
+        "ph": 6.734,
+        "temperature": 29.7,
+        "turbidity": 3,
+        "tds": 324
+      },
+      {
+        "poolId": "audit-controlled-fixture",
+        "timestamp": "2026-12-19T02:45:00.000Z",
+        "ph": 6.733,
+        "temperature": 29.7,
+        "turbidity": 3,
+        "tds": 324
+      },
+      {
+        "poolId": "audit-controlled-fixture",
+        "timestamp": "2026-12-19T02:50:00.000Z",
+        "ph": 6.732,
+        "temperature": 29.7,
+        "turbidity": 3,
+        "tds": 324
+      },
+      {
+        "poolId": "audit-controlled-fixture",
+        "timestamp": "2026-12-19T02:55:00.000Z",
+        "ph": 6.731,
+        "temperature": 29.7,
+        "turbidity": 3,
+        "tds": 324
+      },
+      {
+        "poolId": "audit-controlled-fixture",
+        "timestamp": "2026-12-19T03:00:00.000Z",
+        "ph": 6.73,
+        "temperature": 29.7,
+        "turbidity": 3,
+        "tds": 324
+      }
+    ]
+  },
+  "default_thresholds": {
+    "engine": "LOCAL_V3_ENGINE",
+    "policy_identifier": "fiscycle-local-v3-policy",
+    "anomaly_quality": "VALID",
+    "anomaly": {
+      "ph": "normal",
+      "temperature": "normal",
+      "turbidity": "normal",
+      "tds": "normal"
+    },
+    "horizon_minutes": [
+      30,
+      60,
+      120
+    ],
+    "results": {
+      "ph": {
+        "30": {
+          "score": 46.44,
+          "displayed": 46,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        },
+        "60": {
+          "score": 46.44,
+          "displayed": 46,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        },
+        "120": {
+          "score": 46.44,
+          "displayed": 46,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        }
+      },
+      "temperature": {
+        "30": {
+          "score": 80.75,
+          "displayed": 81,
+          "threshold": {
+            "minimum": 25,
+            "maximum": 30,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        },
+        "60": {
+          "score": 80.75,
+          "displayed": 81,
+          "threshold": {
+            "minimum": 25,
+            "maximum": 30,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        },
+        "120": {
+          "score": 80.75,
+          "displayed": 81,
+          "threshold": {
+            "minimum": 25,
+            "maximum": 30,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        }
+      },
+      "turbidity": {
+        "30": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 88.8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        },
+        "60": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 88.8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        },
+        "120": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 88.8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        }
+      },
+      "tds": {
+        "30": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 506,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        },
+        "60": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 506,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        },
+        "120": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 506,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        }
+      },
+      "overall": {
+        "30": {
+          "score": 80.75,
+          "displayed": 81,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "temperature"
+        },
+        "60": {
+          "score": 80.75,
+          "displayed": 81,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "temperature"
+        },
+        "120": {
+          "score": 80.75,
+          "displayed": 81,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "temperature"
+        }
+      }
+    }
+  },
+  "only_turbidity_override_8": {
+    "engine": "LOCAL_V3_ENGINE",
+    "policy_identifier": "fiscycle-local-v3-policy",
+    "anomaly_quality": "VALID",
+    "anomaly": {
+      "ph": "normal",
+      "temperature": "normal",
+      "turbidity": "normal",
+      "tds": "normal"
+    },
+    "horizon_minutes": [
+      30,
+      60,
+      120
+    ],
+    "results": {
+      "ph": {
+        "30": {
+          "score": 46.44,
+          "displayed": 46,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        },
+        "60": {
+          "score": 46.44,
+          "displayed": 46,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        },
+        "120": {
+          "score": 46.44,
+          "displayed": 46,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        }
+      },
+      "temperature": {
+        "30": {
+          "score": 80.75,
+          "displayed": 81,
+          "threshold": {
+            "minimum": 25,
+            "maximum": 30,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        },
+        "60": {
+          "score": 80.75,
+          "displayed": 81,
+          "threshold": {
+            "minimum": 25,
+            "maximum": 30,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        },
+        "120": {
+          "score": 80.75,
+          "displayed": 81,
+          "threshold": {
+            "minimum": 25,
+            "maximum": 30,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        }
+      },
+      "turbidity": {
+        "30": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": {
+            "minimum": null,
+            "maximum": 8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        },
+        "60": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": {
+            "minimum": null,
+            "maximum": 8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        },
+        "120": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": {
+            "minimum": null,
+            "maximum": 8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        }
+      },
+      "tds": {
+        "30": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 506,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        },
+        "60": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 506,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        },
+        "120": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 506,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        }
+      },
+      "overall": {
+        "30": {
+          "score": 80.75,
+          "displayed": 81,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "temperature"
+        },
+        "60": {
+          "score": 80.75,
+          "displayed": 81,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "temperature"
+        },
+        "120": {
+          "score": 80.75,
+          "displayed": 81,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "temperature"
+        }
+      }
+    }
+  },
+  "seeded_thresholds_stable": {
+    "engine": "LOCAL_V3_ENGINE",
+    "policy_identifier": "fiscycle-local-v3-policy",
+    "anomaly_quality": "VALID",
+    "anomaly": {
+      "ph": "normal",
+      "temperature": "normal",
+      "turbidity": "normal",
+      "tds": "normal"
+    },
+    "horizon_minutes": [
+      30,
+      60,
+      120
+    ],
+    "results": {
+      "ph": {
+        "30": {
+          "score": 46.44,
+          "displayed": 46,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8.5,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        },
+        "60": {
+          "score": 46.44,
+          "displayed": 46,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8.5,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        },
+        "120": {
+          "score": 46.44,
+          "displayed": 46,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8.5,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        }
+      },
+      "temperature": {
+        "30": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": 26,
+            "maximum": 32,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        },
+        "60": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": 26,
+            "maximum": 32,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        },
+        "120": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": 26,
+            "maximum": 32,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        }
+      },
+      "turbidity": {
+        "30": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": {
+            "minimum": null,
+            "maximum": 8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        },
+        "60": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": {
+            "minimum": null,
+            "maximum": 8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        },
+        "120": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": {
+            "minimum": null,
+            "maximum": 8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        }
+      },
+      "tds": {
+        "30": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 500,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        },
+        "60": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 500,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        },
+        "120": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 500,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        }
+      },
+      "overall": {
+        "30": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "turbidity"
+        },
+        "60": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "turbidity"
+        },
+        "120": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "turbidity"
+        }
+      }
+    }
+  },
+  "seeded_thresholds_small_ph_trend": {
+    "engine": "LOCAL_V3_ENGINE",
+    "policy_identifier": "fiscycle-local-v3-policy",
+    "anomaly_quality": "VALID",
+    "anomaly": {
+      "ph": "normal",
+      "temperature": "normal",
+      "turbidity": "normal",
+      "tds": "normal"
+    },
+    "horizon_minutes": [
+      30,
+      60,
+      120
+    ],
+    "results": {
+      "ph": {
+        "30": {
+          "score": 47.1,
+          "displayed": 47,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8.5,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        },
+        "60": {
+          "score": 47.73,
+          "displayed": 48,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8.5,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        },
+        "120": {
+          "score": 49,
+          "displayed": 49,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8.5,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        }
+      },
+      "temperature": {
+        "30": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": 26,
+            "maximum": 32,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        },
+        "60": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": 26,
+            "maximum": 32,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        },
+        "120": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": 26,
+            "maximum": 32,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        }
+      },
+      "turbidity": {
+        "30": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": {
+            "minimum": null,
+            "maximum": 8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        },
+        "60": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": {
+            "minimum": null,
+            "maximum": 8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        },
+        "120": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": {
+            "minimum": null,
+            "maximum": 8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        }
+      },
+      "tds": {
+        "30": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 500,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        },
+        "60": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 500,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        },
+        "120": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 500,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        }
+      },
+      "overall": {
+        "30": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "turbidity"
+        },
+        "60": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "turbidity"
+        },
+        "120": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "turbidity"
+        }
+      }
+    }
+  },
+  "stale_fallback_still_outputs_risk": {
+    "engine": "LOCAL_V3_ENGINE",
+    "policy_identifier": "fiscycle-local-v3-policy",
+    "anomaly_quality": "STALE",
+    "anomaly": {
+      "ph": "normal",
+      "temperature": "normal",
+      "turbidity": "normal",
+      "tds": "normal"
+    },
+    "horizon_minutes": [
+      30,
+      60,
+      120
+    ],
+    "results": {
+      "ph": {
+        "30": {
+          "score": 46.44,
+          "displayed": 46,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8.5,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        },
+        "60": {
+          "score": 46.44,
+          "displayed": 46,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8.5,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        },
+        "120": {
+          "score": 46.44,
+          "displayed": 46,
+          "threshold": {
+            "minimum": 6.5,
+            "maximum": 8.5,
+            "margin": 0.45,
+            "unit": "pH"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST"
+          ],
+          "coverage": [
+            "ph"
+          ],
+          "contributor": "ph"
+        }
+      },
+      "temperature": {
+        "30": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": 26,
+            "maximum": 32,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        },
+        "60": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": 26,
+            "maximum": 32,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        },
+        "120": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": 26,
+            "maximum": 32,
+            "margin": 2,
+            "unit": "°C"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST"
+          ],
+          "coverage": [
+            "temperature"
+          ],
+          "contributor": "temperature"
+        }
+      },
+      "turbidity": {
+        "30": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": {
+            "minimum": null,
+            "maximum": 8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        },
+        "60": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": {
+            "minimum": null,
+            "maximum": 8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        },
+        "120": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": {
+            "minimum": null,
+            "maximum": 8,
+            "margin": 25,
+            "unit": "NTU"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST",
+            "FORECAST_APPROACHES_RESEARCH_THRESHOLD"
+          ],
+          "coverage": [
+            "turbidity"
+          ],
+          "contributor": "turbidity"
+        }
+      },
+      "tds": {
+        "30": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 500,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        },
+        "60": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 500,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        },
+        "120": {
+          "score": 0,
+          "displayed": 0,
+          "threshold": {
+            "minimum": null,
+            "maximum": 500,
+            "margin": 75,
+            "unit": "ppm"
+          },
+          "method": "forecast_trend_proximity",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "RESEARCH_EXCURSION_INDICATOR",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST"
+          ],
+          "coverage": [
+            "tds"
+          ],
+          "contributor": "tds"
+        }
+      },
+      "overall": {
+        "30": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "turbidity"
+        },
+        "60": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "turbidity"
+        },
+        "120": {
+          "score": 76,
+          "displayed": 76,
+          "threshold": null,
+          "method": "max_parameter_heuristic",
+          "score_type": "heuristic",
+          "active_violation": false,
+          "observed_outside": false,
+          "reasons": [
+            "MAXIMUM_OF_COVERED_PARAMETER_INDICATORS",
+            "STALE_TELEMETRY_EVALUATED_ON_LATEST"
+          ],
+          "coverage": [
+            "ph",
+            "temperature",
+            "turbidity",
+            "tds"
+          ],
+          "contributor": "turbidity"
+        }
+      }
+    }
+  },
+  "actual_upstream_sample_mapping": {
+    "raw_turbidity_max": 88.8,
+    "mapped_turbidity_max": 8,
+    "upstream_score_preserved": 0,
+    "upstream_forecast_available": true,
+    "mapped_forecast_available": false,
+    "all_overall_scores_null_causes_fallback": true
+  }
+}

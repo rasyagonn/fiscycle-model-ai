@@ -1,0 +1,222 @@
+{
+  "status": "PASS",
+  "source": "ACTUAL_CSV_STREAM_REPLAY_NOT_LIVE",
+  "records_submitted": 140,
+  "duplicates_deduplicated": true,
+  "conflicting_immutable_record_rejected": true,
+  "latest_record_id": "22214",
+  "latest_forecast_targets": 12,
+  "latest_risk_targets": 15,
+  "performance": {
+    "lane": "replay",
+    "window_days": 1,
+    "forecast": [
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "ph",
+        "horizon": 30,
+        "evaluated": 86,
+        "unknown": 0,
+        "mae": 0.11697566293977284,
+        "rmse": 0.17651901408690268,
+        "bias": -0.0226739849966664,
+        "persistence_mae": 0.13453488372093028,
+        "skill_pct": 13.051797642001207,
+        "interval_coverage": 0.7894736842105263
+      },
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "ph",
+        "horizon": 60,
+        "evaluated": 72,
+        "unknown": 0,
+        "mae": 0.16361111111111112,
+        "rmse": 0.20658600576461564,
+        "bias": -0.14666666666666664,
+        "persistence_mae": 0.16361111111111112,
+        "skill_pct": 0.0,
+        "interval_coverage": 0.9027777777777778
+      },
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "ph",
+        "horizon": 120,
+        "evaluated": 44,
+        "unknown": 0,
+        "mae": 0.27818181818181825,
+        "rmse": 0.3297588650679601,
+        "bias": -0.2772727272727273,
+        "persistence_mae": 0.27818181818181825,
+        "skill_pct": 0.0,
+        "interval_coverage": 0.9545454545454546
+      },
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "tds",
+        "horizon": 30,
+        "evaluated": 86,
+        "unknown": 0,
+        "mae": 1.872093023255814,
+        "rmse": 3.632860363213077,
+        "bias": 1.127906976744186,
+        "persistence_mae": 1.872093023255814,
+        "skill_pct": 0.0,
+        "interval_coverage": 0.813953488372093
+      },
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "tds",
+        "horizon": 60,
+        "evaluated": 72,
+        "unknown": 0,
+        "mae": 3.2083333333333335,
+        "rmse": 4.703721930556695,
+        "bias": 1.7916666666666667,
+        "persistence_mae": 3.2083333333333335,
+        "skill_pct": 0.0,
+        "interval_coverage": 0.7083333333333334
+      },
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "tds",
+        "horizon": 120,
+        "evaluated": 44,
+        "unknown": 0,
+        "mae": 5.012217614680177,
+        "rmse": 6.000705486744067,
+        "bias": 2.9667630692256313,
+        "persistence_mae": 4.636363636363637,
+        "skill_pct": -8.106654434278315,
+        "interval_coverage": 0.0
+      },
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "temperature",
+        "horizon": 30,
+        "evaluated": 86,
+        "unknown": 0,
+        "mae": 0.10382329172370725,
+        "rmse": 0.16495600276246572,
+        "bias": -0.10150188942207912,
+        "persistence_mae": 0.15697674418604643,
+        "skill_pct": 33.86071786489757,
+        "interval_coverage": 0.7017543859649122
+      },
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "temperature",
+        "horizon": 60,
+        "evaluated": 72,
+        "unknown": 0,
+        "mae": 0.19211166103369504,
+        "rmse": 0.2333060393177073,
+        "bias": -0.16795636228730842,
+        "persistence_mae": 0.32083333333333297,
+        "skill_pct": 40.12104071677031,
+        "interval_coverage": 0.4883720930232558
+      },
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "temperature",
+        "horizon": 120,
+        "evaluated": 44,
+        "unknown": 0,
+        "mae": 0.46070112939929203,
+        "rmse": 0.48714249129970993,
+        "bias": -0.46070112939929203,
+        "persistence_mae": 0.5977272727272717,
+        "skill_pct": 22.924525879966218,
+        "interval_coverage": 0.0
+      },
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "turbidity",
+        "horizon": 30,
+        "evaluated": 86,
+        "unknown": 0,
+        "mae": 0.38639534883720916,
+        "rmse": 0.4641909691214959,
+        "bias": 0.0324418604651163,
+        "persistence_mae": 0.41581395348837213,
+        "skill_pct": 7.074944071588407,
+        "interval_coverage": 0.9298245614035088
+      },
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "turbidity",
+        "horizon": 60,
+        "evaluated": 72,
+        "unknown": 0,
+        "mae": 0.37736111111111104,
+        "rmse": 0.46924436893560884,
+        "bias": 0.011249999999999994,
+        "persistence_mae": 0.436111111111111,
+        "skill_pct": 13.471337579617826,
+        "interval_coverage": 0.9534883720930233
+      },
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "turbidity",
+        "horizon": 120,
+        "evaluated": 44,
+        "unknown": 0,
+        "mae": 0.3309090909090909,
+        "rmse": 0.3912799509302771,
+        "bias": -0.039545454545454654,
+        "persistence_mae": 0.36659090909090913,
+        "skill_pct": 9.733415995040318,
+        "interval_coverage": 1.0
+      }
+    ],
+    "risk": [
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "temperature",
+        "horizon": 30,
+        "evaluated": 43,
+        "unknown": 0,
+        "score_pr_auc": null,
+        "precision": null,
+        "recall": null,
+        "independent_onset_clusters": 0,
+        "false_alert_clusters_per_observed_day": 0.0,
+        "lead_time_median_minutes": null,
+        "brier": null,
+        "calibration": "RESEARCH_SCORE_ONLY"
+      },
+      {
+        "version": "water-v3.0.0-shadow",
+        "parameter": "temperature",
+        "horizon": 60,
+        "evaluated": 29,
+        "unknown": 0,
+        "score_pr_auc": null,
+        "precision": null,
+        "recall": null,
+        "independent_onset_clusters": 0,
+        "false_alert_clusters_per_observed_day": 0.0,
+        "lead_time_median_minutes": null,
+        "brier": null,
+        "calibration": "RESEARCH_SCORE_ONLY"
+      }
+    ],
+    "anomaly_events": {
+      "events": 0,
+      "candidates": 0,
+      "recovered": 0
+    },
+    "operations": {
+      "observations": 140,
+      "failed": 0,
+      "late": 0,
+      "completed": 140,
+      "data_quality": {
+        "VALID": 140,
+        "PARTIAL": 0,
+        "INVALID": 0,
+        "STALE": 0
+      },
+      "latency_p95_ms": 193.1409599993457
+    }
+  }
+}

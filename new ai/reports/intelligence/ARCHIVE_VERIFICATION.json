@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "EXTRACTED_RELEASE_EXTERNAL_TEST_VENV_ISOLATED_DATABASE",
+  "python_tests_passed": 33,
+  "node_contract_tests_passed": 3,
+  "pip_check": "PASS",
+  "startup_artifact_preflight": "PASS",
+  "authenticated_local_http": "PASS",
+  "trajectory_points": 160,
+  "legacy_forecast_targets": 12,
+  "risk_targets": 15,
+  "temporary_path_setup": "Created the .cache parent directory after the initial pytest basetemp setup error"
+}

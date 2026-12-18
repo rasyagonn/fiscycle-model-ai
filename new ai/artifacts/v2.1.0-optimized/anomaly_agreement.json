@@ -1,0 +1,29 @@
+{
+  "selection": {
+    "point_flags": 20,
+    "context_flags": 19,
+    "both_forests": 0,
+    "point_only": 20,
+    "context_only": 19,
+    "any_temporal_rule": 54,
+    "temporal_and_dual_forest": 0
+  },
+  "calibration": {
+    "point_flags": 74,
+    "context_flags": 13,
+    "both_forests": 0,
+    "point_only": 74,
+    "context_only": 13,
+    "any_temporal_rule": 35,
+    "temporal_and_dual_forest": 0
+  },
+  "test": {
+    "point_flags": 898,
+    "context_flags": 511,
+    "both_forests": 465,
+    "point_only": 433,
+    "context_only": 46,
+    "any_temporal_rule": 125,
+    "temporal_and_dual_forest": 51
+  }
+}

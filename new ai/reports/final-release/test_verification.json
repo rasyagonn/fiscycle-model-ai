@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "source": {
+    "python": "3.13.3",
+    "tests_passed": 27,
+    "tests_failed": 0,
+    "pip_check": "PASS",
+    "launcher_preflight": "PASS"
+  },
+  "extracted_archive": {
+    "python": "3.13.3",
+    "new_virtual_environment": true,
+    "used_system_site_packages": false,
+    "installed_exact_requirements_from_pypi": true,
+    "pip_check": "PASS",
+    "launcher_preflight": "PASS",
+    "tests_passed": 27,
+    "tests_failed": 0,
+    "windows_launcher": "PASS",
+    "graceful_shutdown": "PASS",
+    "health_status": 200,
+    "openapi_docs_status": 200,
+    "unauthenticated_prediction_status": 401,
+    "forecast_and_risk_values_match_reference": true,
+    "replay": "PASS_AFTER_RESUME_FROM_SAME_SQLITE",
+    "initial_external_replay_timeout_seconds": 120,
+    "http_verification": "archive_http_verification.json"
+  },
+  "http_verification": "http_verification.json",
+  "docker": "UNAVAILABLE_LOCAL",
+  "production_database": "NOT_CONNECTED"
+}

@@ -1,0 +1,72 @@
+{
+  "units": {
+    "ph": "pH",
+    "temperature": "°C",
+    "turbidity": "NTU",
+    "tds": "ppm"
+  },
+  "measurement_validity": {
+    "ph": {
+      "minimum": 0,
+      "maximum": 14
+    },
+    "temperature": {
+      "sentinels": [
+        -127,
+        0
+      ]
+    },
+    "turbidity": {
+      "minimum": 0
+    },
+    "tds": {
+      "minimum": 0
+    }
+  },
+  "version": "clarias-and-site-excursion-research-v3",
+  "research_thresholds": {
+    "ph": {
+      "minimum": 6.5,
+      "maximum": 8.0,
+      "unit": "pH",
+      "species": "Clarias gariepinus (African catfish)",
+      "context": "reference range for catfish cultivation; stock and calibration at monitored pond unverified",
+      "source": "https://www.bi.go.id/id/umkm/pembiayaan/Documents/7a88ae6b82d64bb7a201ce33492e37b8PolaPembiayaanUsahaKecilSyariahBudidayaPembesaranI.pdf#page=36",
+      "approval": "RESEARCH_ONLY_UNAPPROVED",
+      "kind": "LITERATURE_RESEARCH_RANGE"
+    },
+    "temperature": {
+      "minimum": 25,
+      "maximum": 30,
+      "unit": "°C",
+      "species": "Clarias gariepinus (African catfish)",
+      "context": "SNI 6484.3:2014 range quoted in aquaculture experiment; transfer to this pond is unverified",
+      "source": "https://ejournal-balitbang.kkp.go.id/index.php/jra/article/download/12653/8517#page=16",
+      "approval": "RESEARCH_ONLY_UNAPPROVED",
+      "kind": "LITERATURE_RESEARCH_RANGE"
+    },
+    "tds": {
+      "minimum": null,
+      "maximum": 506.0,
+      "unit": "ppm",
+      "context": "catfish_control historical training distribution, one-sided 95th percentile",
+      "species": "stock strain at this pond not verified",
+      "approval": "RESEARCH_ONLY_UNAPPROVED",
+      "kind": "SITE_EMPIRICAL_EXCURSION",
+      "source": "TRAIN_ONLY_DATA_CONTROL",
+      "limitations": "Distributional excursion, not an aquaculture safety threshold"
+    },
+    "turbidity": {
+      "minimum": null,
+      "maximum": 88.8,
+      "unit": "NTU",
+      "context": "catfish_control historical training distribution, one-sided 95th percentile",
+      "species": "stock strain at this pond not verified",
+      "approval": "RESEARCH_ONLY_UNAPPROVED",
+      "kind": "SITE_EMPIRICAL_EXCURSION",
+      "source": "TRAIN_ONLY_DATA_CONTROL",
+      "limitations": "Distributional excursion, not an aquaculture safety threshold"
+    }
+  },
+  "approved_operational_thresholds": {}
+}

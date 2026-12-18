@@ -1,0 +1,13 @@
+{
+  "status": "PASS_LOCAL",
+  "automated_tests_passed": 22,
+  "dependency_check": "PASS",
+  "api_paths": 14,
+  "original_frozen_files_match_supplied_zip": true,
+  "benchmark_identical_pair_counts": 45892,
+  "prospective_guard_rejected_old_csv": true,
+  "replay_evidence": "stream_replay_release.json",
+  "provider_database": "NOT_CONNECTED",
+  "docker": "NOT_RUN_ENGINE_UNAVAILABLE",
+  "cloud": "NOT_DEPLOYED"
+}

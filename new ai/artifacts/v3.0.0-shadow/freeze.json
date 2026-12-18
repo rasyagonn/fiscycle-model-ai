@@ -1,0 +1,29 @@
+{
+  "version": "water-v3.0.0-shadow",
+  "sha256_bundle": "0c398479e0591315f6b977cf0ee2d6d41d6575897c18c8d5ad4faf2298e7573c",
+  "versions": {
+    "python": "3.13.3",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0",
+    "pydantic": "2.13.4",
+    "matplotlib": "3.11.2"
+  },
+  "sensor_window_start": "2026-11-03T13:36:37.214743+00:00",
+  "sensor_window_end": "2026-12-11T14:59:35.467670+00:00",
+  "training_cutoff": "2026-12-05T22:52:49.889832+00:00",
+  "parent_sha256": "d5055d34bd14a1c7f15067ebbe2c34512f9953aa1cd73c829e073ed77325cde7",
+  "data_fingerprint": "4f8f9b87adea3d020fdd2b8f8c0717324d518028f7ed9bef14269cbbd3576fe3",
+  "code_sha256": {
+    "forecasting.py": "e124e6af98ea06c149ce561586e5d761a24511aece968ab1ce66da57688d5392",
+    "model.py": "9c496c2e6f3ad9de018467ac690f890e864b934e2db3515b5926c4f94af56da8",
+    "risk.py": "a0e41bef8bad76c62226683d3f2f0f1cb6a7cbd9fdaf6e53f4c23f3187f15232"
+  },
+  "release_role": "shadow_candidate",
+  "operational_authorization": false
+}

@@ -1,0 +1,185 @@
+{
+  "scope": "PREVIOUSLY_OBSERVED_BENCHMARK",
+  "rows": 3890,
+  "calendar_days_wib": 6,
+  "flag_rows": 635,
+  "flags_per_day": 105.83333333333333,
+  "confirmed_flag_rows": 479,
+  "category_episodes": 39,
+  "merged_temporal_episodes": 21,
+  "episodes_per_day": 3.5,
+  "alerts_per_day": 5.833333333333333,
+  "median_merged_duration_minutes": 25.2036721,
+  "categories": {
+    "ph": {
+      "invalid_measurement": 0,
+      "missing_measurement": 0,
+      "suspected_flatline": 0,
+      "sudden_increase": 5,
+      "sudden_decrease": 0,
+      "unusual_temporal": 60
+    },
+    "temperature": {
+      "invalid_measurement": 0,
+      "missing_measurement": 0,
+      "suspected_flatline": 53,
+      "sudden_increase": 13,
+      "sudden_decrease": 14,
+      "unusual_temporal": 8
+    },
+    "turbidity": {
+      "invalid_measurement": 0,
+      "missing_measurement": 0,
+      "suspected_flatline": 0,
+      "sudden_increase": 56,
+      "sudden_decrease": 50,
+      "unusual_temporal": 60
+    },
+    "tds": {
+      "invalid_measurement": 0,
+      "missing_measurement": 0,
+      "suspected_flatline": 0,
+      "sudden_increase": 19,
+      "sudden_decrease": 33,
+      "unusual_temporal": 22
+    },
+    "multivariate": {
+      "unusual_multivariate": 465
+    }
+  },
+  "ground_truth": "NOT_AVAILABLE",
+  "historical_cases": [
+    {
+      "event_id": "6cbb164d242f721f6329",
+      "parameter": "ph",
+      "reason": "unusual_temporal",
+      "start_utc": "2026-12-06T09:37:31.192868+00:00",
+      "confirmed_utc": "2026-12-06T09:41:43.281081+00:00",
+      "notify": true,
+      "severity": "review",
+      "end_utc": "2026-12-06T09:56:25.142799+00:00",
+      "state": "recovered"
+    },
+    {
+      "event_id": "762b5b7f2564291195d7",
+      "parameter": "ph",
+      "reason": "unusual_temporal",
+      "start_utc": "2026-12-07T09:31:47.928089+00:00",
+      "confirmed_utc": "2026-12-07T09:36:00.120876+00:00",
+      "notify": true,
+      "severity": "review",
+      "end_utc": "2026-12-07T09:57:00.148415+00:00",
+      "state": "recovered"
+    },
+    {
+      "event_id": "a09d881510622f8cdc46",
+      "parameter": "ph",
+      "reason": "unusual_temporal",
+      "start_utc": "2026-12-08T10:29:04.369043+00:00",
+      "confirmed_utc": "2026-12-08T10:33:16.481267+00:00",
+      "notify": true,
+      "severity": "review",
+      "end_utc": "2026-12-08T10:54:16.446205+00:00",
+      "state": "recovered"
+    },
+    {
+      "event_id": "24a120fa7a9daab83137",
+      "parameter": "ph",
+      "reason": "unusual_temporal",
+      "start_utc": "2026-12-10T10:42:49.290783+00:00",
+      "confirmed_utc": "2026-12-10T10:47:01.367979+00:00",
+      "notify": true,
+      "severity": "review",
+      "end_utc": "2026-12-10T11:10:07.729069+00:00",
+      "state": "recovered"
+    },
+    {
+      "event_id": "23ace88c98326681fdf1",
+      "parameter": "ph",
+      "reason": "unusual_temporal",
+      "start_utc": "2026-12-11T09:42:30.065106+00:00",
+      "confirmed_utc": "2026-12-11T09:46:41.711931+00:00",
+      "notify": true,
+      "severity": "review",
+      "end_utc": "2026-12-11T10:05:35.683347+00:00",
+      "state": "recovered"
+    },
+    {
+      "event_id": "cc3df19daaeaa17999db",
+      "parameter": "temperature",
+      "reason": "suspected_flatline",
+      "start_utc": "2026-12-07T00:48:54.429638+00:00",
+      "confirmed_utc": "2026-12-07T00:53:06.362940+00:00",
+      "notify": true,
+      "severity": "review",
+      "end_utc": "2026-12-07T01:03:36.447791+00:00",
+      "state": "recovered"
+    },
+    {
+      "event_id": "7603a46dce19916f8762",
+      "parameter": "temperature",
+      "reason": "suspected_flatline",
+      "start_utc": "2026-12-09T09:49:44.704632+00:00",
+      "confirmed_utc": "2026-12-09T09:53:56.664380+00:00",
+      "notify": true,
+      "severity": "elevated_review",
+      "end_utc": "2026-12-09T11:03:14.864291+00:00",
+      "state": "recovered"
+    },
+    {
+      "event_id": "4e6b602de169404af064",
+      "parameter": "temperature",
+      "reason": "suspected_flatline",
+      "start_utc": "2026-12-10T10:15:31.196888+00:00",
+      "confirmed_utc": "2026-12-10T10:19:43.385786+00:00",
+      "notify": true,
+      "severity": "review",
+      "end_utc": "2026-12-10T10:51:13.217302+00:00",
+      "state": "recovered"
+    },
+    {
+      "event_id": "ab31b7e49347392c7b49",
+      "parameter": "temperature",
+      "reason": "sudden_decrease",
+      "start_utc": "2026-12-10T11:14:19.186010+00:00",
+      "confirmed_utc": "2026-12-10T11:18:31.311063+00:00",
+      "notify": true,
+      "severity": "review",
+      "end_utc": "2026-12-10T11:37:25.153192+00:00",
+      "state": "recovered"
+    },
+    {
+      "event_id": "0fe3ee0eb74335c2def0",
+      "parameter": "temperature",
+      "reason": "sudden_decrease",
+      "start_utc": "2026-12-10T14:31:42.998649+00:00",
+      "confirmed_utc": "2026-12-10T14:35:55.342620+00:00",
+      "notify": true,
+      "severity": "review",
+      "end_utc": "2026-12-10T14:42:13.078943+00:00",
+      "state": "recovered"
+    },
+    {
+      "event_id": "7ab3b7e4d4960f0e431e",
+      "parameter": "temperature",
+      "reason": "unusual_temporal",
+      "start_utc": "2026-12-10T11:14:19.186010+00:00",
+      "confirmed_utc": "2026-12-10T11:18:31.311063+00:00",
+      "notify": true,
+      "severity": "review",
+      "end_utc": "2026-12-10T11:24:49.142064+00:00",
+      "state": "recovered"
+    },
+    {
+      "event_id": "33ce6cd7de8fb6b22a57",
+      "parameter": "turbidity",
+      "reason": "sudden_increase",
+      "start_utc": "2026-12-09T23:11:56.163073+00:00",
+      "confirmed_utc": "2026-12-09T23:16:07.865459+00:00",
+      "notify": true,
+      "severity": "review",
+      "end_utc": "2026-12-09T23:24:31.888600+00:00",
+      "state": "recovered"
+    }
+  ]
+}

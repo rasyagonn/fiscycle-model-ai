@@ -1,0 +1,30 @@
+{
+  "data_rows": 25933,
+  "development_rows": 22043,
+  "test_rows": 3890,
+  "test_end_utc": "2026-12-11T14:59:35.467670+00:00",
+  "artifact_sha256_after_test": "ceb407df75fa7919633ba9571c7a4e236508484f6b4b96c02a8ba63d29065c09",
+  "scope": "PREVIOUSLY_OBSERVED_BENCHMARK_CHRONOLOGICALLY_EXCLUDED_FROM_NEW_TRAINING",
+  "stability": {
+    "ph": {
+      "complete_origins": 3682,
+      "median_forecast_total_variation": 0.060750961444492546,
+      "median_observed_total_variation": 0.5600000000000005
+    },
+    "temperature": {
+      "complete_origins": 3682,
+      "median_forecast_total_variation": 0.3263772194358019,
+      "median_observed_total_variation": 0.3000000000000007
+    },
+    "turbidity": {
+      "complete_origins": 3682,
+      "median_forecast_total_variation": 0.17999999999999972,
+      "median_observed_total_variation": 10.975000000000001
+    },
+    "tds": {
+      "complete_origins": 3682,
+      "median_forecast_total_variation": 1.6581500975668177,
+      "median_observed_total_variation": 8.0
+    }
+  }
+}

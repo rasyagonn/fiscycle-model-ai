@@ -1,0 +1,6 @@
+{
+  "matching_forecast_pairs": 45892,
+  "targets": 12,
+  "old_and_new_use_identical_actuals": true,
+  "benchmark": "PREVIOUSLY_OBSERVED_BENCHMARK"
+}

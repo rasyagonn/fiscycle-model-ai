@@ -1,0 +1,14 @@
+# Preserve file bytes used by the evaluation freeze on Windows and Linux.
+/app/water_v2/data.py -text
+/app/water_v2/anomaly.py -text
+/app/water_v2/risk.py -text
+/app/water_v2/policy.json -text
+/tools/water_v2_experiment.py -text
+/app/water_v2/policy_v21.json -text
+/app/water_v2/optimization.py -text
+/app/water_v2/events_v21.py -text
+/app/water_v2/risk_v21.py -text
+/tools/optimize_water_v21.py -text
+/app/water_v3/model.py -text
+/app/water_v3/risk.py -text
+/app/water_v3/forecasting.py -text

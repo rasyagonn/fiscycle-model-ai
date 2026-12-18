@@ -1,0 +1,167 @@
+[
+  {
+    "parameter": "ph",
+    "horizon": 30,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "temperature",
+    "horizon": 30,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "turbidity",
+    "horizon": 30,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "tds",
+    "horizon": 30,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "overall",
+    "horizon": 30,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "ph",
+    "horizon": 60,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "temperature",
+    "horizon": 60,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "turbidity",
+    "horizon": 60,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "tds",
+    "horizon": 60,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "overall",
+    "horizon": 60,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "ph",
+    "horizon": 120,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "temperature",
+    "horizon": 120,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "turbidity",
+    "horizon": 120,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "tds",
+    "horizon": 120,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  },
+  {
+    "parameter": "overall",
+    "horizon": 120,
+    "status": "unavailable",
+    "reason": "NO_APPROVED_OPERATIONAL_THRESHOLDS",
+    "positive": null,
+    "negative": null,
+    "independent_episodes": null,
+    "unknown": 3890,
+    "unknown_pct": 100.0
+  }
+]

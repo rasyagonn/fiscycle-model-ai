@@ -1,0 +1,803 @@
+[
+  {
+    "parameter": "ph",
+    "horizon": 30,
+    "threshold": {
+      "minimum": 6.5,
+      "maximum": 8.0,
+      "unit": "pH",
+      "species": "Clarias gariepinus (African catfish)",
+      "context": "reference range for catfish cultivation; stock and calibration at monitored pond unverified",
+      "source": "https://www.bi.go.id/id/umkm/pembiayaan/Documents/7a88ae6b82d64bb7a201ce33492e37b8PolaPembiayaanUsahaKecilSyariahBudidayaPembesaranI.pdf#page=36",
+      "approval": "RESEARCH_ONLY_UNAPPROVED"
+    },
+    "status": "experimental",
+    "splits": {
+      "train": {
+        "positive": 192,
+        "negative": 5595,
+        "unknown": 1745,
+        "positive_ratio": 0.03317781233799896,
+        "independent_episode_clusters": 14,
+        "clusters_total": 14,
+        "episode_durations_minutes": [
+          802.18392045,
+          707.6889320833333,
+          793.786696,
+          558.5914370666667,
+          4.19911335,
+          305.5761911,
+          6.303503733333333,
+          10.502378283333334,
+          14.701602833333334,
+          16.7871466,
+          190.91448290000002,
+          12.602854766666667,
+          18.899062150000002,
+          8.400319
+        ],
+        "calendar_days": 12
+      },
+      "selection": {
+        "positive": 57,
+        "negative": 1442,
+        "unknown": 446,
+        "positive_ratio": 0.03802535023348899,
+        "independent_episode_clusters": 4,
+        "clusters_total": 4,
+        "episode_durations_minutes": [
+          52.49182656666667,
+          69.71271613333333,
+          285.59255563333335,
+          461.99113071666665
+        ],
+        "calendar_days": 4
+      },
+      "calibration": {
+        "positive": 53,
+        "negative": 1560,
+        "unknown": 332,
+        "positive_ratio": 0.0328580285182889,
+        "independent_episode_clusters": 4,
+        "clusters_total": 4,
+        "episode_durations_minutes": [
+          161.69584355,
+          453.59280565,
+          29.399898916666665,
+          4.2001970166666664
+        ],
+        "calendar_days": 4
+      }
+    },
+    "eligible_episode_clusters": {
+      "train": 13,
+      "selection": 4,
+      "calibration": 4
+    },
+    "algorithm": "random_forest",
+    "selection_pr_auc": {
+      "historical_rate": 0.03969359331476323,
+      "logistic": 0.10344051811433222,
+      "random_forest": 0.1947539821277808
+    },
+    "probability_status": "RAW_SCORE_NOT_CALIBRATED",
+    "selection_rule_average_precision": {
+      "historical_rate": 0.03969359331476323,
+      "proximity_rule": 0.4102638472079113,
+      "trend_crossing_rule": 0.20897186025854408,
+      "model_b_grid_warning": 0.1788862825587646
+    }
+  },
+  {
+    "parameter": "ph",
+    "horizon": 60,
+    "threshold": {
+      "minimum": 6.5,
+      "maximum": 8.0,
+      "unit": "pH",
+      "species": "Clarias gariepinus (African catfish)",
+      "context": "reference range for catfish cultivation; stock and calibration at monitored pond unverified",
+      "source": "https://www.bi.go.id/id/umkm/pembiayaan/Documents/7a88ae6b82d64bb7a201ce33492e37b8PolaPembiayaanUsahaKecilSyariahBudidayaPembesaranI.pdf#page=36",
+      "approval": "RESEARCH_ONLY_UNAPPROVED"
+    },
+    "status": "experimental",
+    "splits": {
+      "train": {
+        "positive": 358,
+        "negative": 5396,
+        "unknown": 1778,
+        "positive_ratio": 0.06221758776503302,
+        "independent_episode_clusters": 14,
+        "clusters_total": 14,
+        "episode_durations_minutes": [
+          802.18392045,
+          707.6889320833333,
+          793.786696,
+          558.5914370666667,
+          4.19911335,
+          305.5761911,
+          6.303503733333333,
+          10.502378283333334,
+          14.701602833333334,
+          16.7871466,
+          190.91448290000002,
+          12.602854766666667,
+          18.899062150000002,
+          8.400319
+        ],
+        "calendar_days": 12
+      },
+      "selection": {
+        "positive": 113,
+        "negative": 1358,
+        "unknown": 474,
+        "positive_ratio": 0.07681849082256968,
+        "independent_episode_clusters": 4,
+        "clusters_total": 4,
+        "episode_durations_minutes": [
+          52.49182656666667,
+          69.71271613333333,
+          285.59255563333335,
+          461.99113071666665
+        ],
+        "calendar_days": 4
+      },
+      "calibration": {
+        "positive": 109,
+        "negative": 1490,
+        "unknown": 346,
+        "positive_ratio": 0.06816760475297061,
+        "independent_episode_clusters": 4,
+        "clusters_total": 4,
+        "episode_durations_minutes": [
+          161.69584355,
+          453.59280565,
+          29.399898916666665,
+          4.2001970166666664
+        ],
+        "calendar_days": 4
+      }
+    },
+    "eligible_episode_clusters": {
+      "train": 13,
+      "selection": 4,
+      "calibration": 4
+    },
+    "algorithm": "random_forest",
+    "selection_pr_auc": {
+      "historical_rate": 0.08025568181818182,
+      "logistic": 0.10557119037943218,
+      "random_forest": 0.34610127887353115
+    },
+    "probability_status": "RAW_SCORE_NOT_CALIBRATED",
+    "selection_rule_average_precision": {
+      "historical_rate": 0.08025568181818182,
+      "proximity_rule": 0.38604559399272464,
+      "trend_crossing_rule": 0.3557311051780079,
+      "model_b_grid_warning": 0.15703816371681417
+    }
+  },
+  {
+    "parameter": "ph",
+    "horizon": 120,
+    "threshold": {
+      "minimum": 6.5,
+      "maximum": 8.0,
+      "unit": "pH",
+      "species": "Clarias gariepinus (African catfish)",
+      "context": "reference range for catfish cultivation; stock and calibration at monitored pond unverified",
+      "source": "https://www.bi.go.id/id/umkm/pembiayaan/Documents/7a88ae6b82d64bb7a201ce33492e37b8PolaPembiayaanUsahaKecilSyariahBudidayaPembesaranI.pdf#page=36",
+      "approval": "RESEARCH_ONLY_UNAPPROVED"
+    },
+    "status": "experimental",
+    "splits": {
+      "train": {
+        "positive": 682,
+        "negative": 5014,
+        "unknown": 1836,
+        "positive_ratio": 0.11973314606741572,
+        "independent_episode_clusters": 14,
+        "clusters_total": 14,
+        "episode_durations_minutes": [
+          802.18392045,
+          707.6889320833333,
+          793.786696,
+          558.5914370666667,
+          4.19911335,
+          305.5761911,
+          6.303503733333333,
+          10.502378283333334,
+          14.701602833333334,
+          16.7871466,
+          190.91448290000002,
+          12.602854766666667,
+          18.899062150000002,
+          8.400319
+        ],
+        "calendar_days": 12
+      },
+      "selection": {
+        "positive": 229,
+        "negative": 1206,
+        "unknown": 510,
+        "positive_ratio": 0.15958188153310104,
+        "independent_episode_clusters": 4,
+        "clusters_total": 4,
+        "episode_durations_minutes": [
+          52.49182656666667,
+          69.71271613333333,
+          285.59255563333335,
+          461.99113071666665
+        ],
+        "calendar_days": 4
+      },
+      "calibration": {
+        "positive": 225,
+        "negative": 1345,
+        "unknown": 375,
+        "positive_ratio": 0.14331210191082802,
+        "independent_episode_clusters": 4,
+        "clusters_total": 4,
+        "episode_durations_minutes": [
+          161.69584355,
+          453.59280565,
+          29.399898916666665,
+          4.2001970166666664
+        ],
+        "calendar_days": 4
+      }
+    },
+    "eligible_episode_clusters": {
+      "train": 13,
+      "selection": 4,
+      "calibration": 4
+    },
+    "algorithm": "random_forest",
+    "selection_pr_auc": {
+      "historical_rate": 0.16690962099125364,
+      "logistic": 0.2047668020452575,
+      "random_forest": 0.3875822688517242
+    },
+    "probability_status": "RAW_SCORE_NOT_CALIBRATED",
+    "selection_rule_average_precision": {
+      "historical_rate": 0.16690962099125364,
+      "proximity_rule": 0.33593492920947826,
+      "trend_crossing_rule": 0.3235821081155722,
+      "model_b_grid_warning": 0.1995002991839281
+    }
+  },
+  {
+    "parameter": "temperature",
+    "horizon": 30,
+    "threshold": {
+      "minimum": 25,
+      "maximum": 30,
+      "unit": "°C (sensor scale inferred)",
+      "species": "Clarias gariepinus (African catfish)",
+      "context": "SNI 6484.3:2014 range quoted in aquaculture experiment; transfer to this pond is unverified",
+      "source": "https://ejournal-balitbang.kkp.go.id/index.php/jra/article/download/12653/8517#page=16",
+      "approval": "RESEARCH_ONLY_UNAPPROVED"
+    },
+    "status": "experimental",
+    "splits": {
+      "train": {
+        "positive": 334,
+        "negative": 7758,
+        "unknown": 10061,
+        "positive_ratio": 0.04127533366287692,
+        "independent_episode_clusters": 24,
+        "clusters_total": 24,
+        "episode_durations_minutes": [
+          573.2951321,
+          320.19377210000005,
+          915.58427985,
+          932.3834962666666,
+          1068.88654515,
+          1125.8519317833334,
+          497.69014331666665,
+          757.75159865,
+          961.7846794166667,
+          1178.0793416166666,
+          687.4086910000001,
+          545.9836433166666,
+          285.5939351166666,
+          170.09572688333336,
+          447.29197818333336,
+          999.5831084,
+          128.09788681666666,
+          684.8108500666666,
+          579.5867087166666,
+          312.41360460000004,
+          1037.77559885,
+          438.8907900166667,
+          545.9929930166667,
+          132.2998521
+        ],
+        "calendar_days": 28
+      },
+      "selection": {
+        "positive": 45,
+        "negative": 1245,
+        "unknown": 655,
+        "positive_ratio": 0.03488372093023256,
+        "independent_episode_clusters": 3,
+        "clusters_total": 3,
+        "episode_durations_minutes": [
+          10.438552666666668,
+          132.29873541666666,
+          823.1922430666667
+        ],
+        "calendar_days": 4
+      },
+      "calibration": {
+        "positive": 42,
+        "negative": 1014,
+        "unknown": 889,
+        "positive_ratio": 0.03977272727272727,
+        "independent_episode_clusters": 3,
+        "clusters_total": 3,
+        "episode_durations_minutes": [
+          726.58819525,
+          709.7878601,
+          392.6923265833333
+        ],
+        "calendar_days": 4
+      }
+    },
+    "eligible_episode_clusters": {
+      "train": 24,
+      "selection": 3,
+      "calibration": 3
+    },
+    "algorithm": "random_forest",
+    "selection_pr_auc": {
+      "historical_rate": 0.03488372093023256,
+      "logistic": 0.32262050956541205,
+      "random_forest": 0.7219643862253783
+    },
+    "probability_status": "RAW_SCORE_NOT_CALIBRATED",
+    "selection_rule_average_precision": {
+      "historical_rate": 0.03488372093023256,
+      "proximity_rule": 0.15430020944200573,
+      "trend_crossing_rule": 0.28024015807873537,
+      "model_b_grid_warning": 0.10471163890263345
+    }
+  },
+  {
+    "parameter": "temperature",
+    "horizon": 60,
+    "threshold": {
+      "minimum": 25,
+      "maximum": 30,
+      "unit": "°C (sensor scale inferred)",
+      "species": "Clarias gariepinus (African catfish)",
+      "context": "SNI 6484.3:2014 range quoted in aquaculture experiment; transfer to this pond is unverified",
+      "source": "https://ejournal-balitbang.kkp.go.id/index.php/jra/article/download/12653/8517#page=16",
+      "approval": "RESEARCH_ONLY_UNAPPROVED"
+    },
+    "status": "experimental",
+    "splits": {
+      "train": {
+        "positive": 670,
+        "negative": 7422,
+        "unknown": 10061,
+        "positive_ratio": 0.08279782501235788,
+        "independent_episode_clusters": 24,
+        "clusters_total": 24,
+        "episode_durations_minutes": [
+          573.2951321,
+          320.19377210000005,
+          915.58427985,
+          932.3834962666666,
+          1068.88654515,
+          1125.8519317833334,
+          497.69014331666665,
+          757.75159865,
+          961.7846794166667,
+          1178.0793416166666,
+          687.4086910000001,
+          545.9836433166666,
+          285.5939351166666,
+          170.09572688333336,
+          447.29197818333336,
+          999.5831084,
+          128.09788681666666,
+          684.8108500666666,
+          579.5867087166666,
+          312.41360460000004,
+          1037.77559885,
+          438.8907900166667,
+          545.9929930166667,
+          132.2998521
+        ],
+        "calendar_days": 28
+      },
+      "selection": {
+        "positive": 87,
+        "negative": 1189,
+        "unknown": 669,
+        "positive_ratio": 0.06818181818181818,
+        "independent_episode_clusters": 3,
+        "clusters_total": 3,
+        "episode_durations_minutes": [
+          10.438552666666668,
+          132.29873541666666,
+          823.1922430666667
+        ],
+        "calendar_days": 4
+      },
+      "calibration": {
+        "positive": 84,
+        "negative": 958,
+        "unknown": 903,
+        "positive_ratio": 0.08061420345489444,
+        "independent_episode_clusters": 3,
+        "clusters_total": 3,
+        "episode_durations_minutes": [
+          726.58819525,
+          709.7878601,
+          392.6923265833333
+        ],
+        "calendar_days": 4
+      }
+    },
+    "eligible_episode_clusters": {
+      "train": 24,
+      "selection": 3,
+      "calibration": 3
+    },
+    "algorithm": "random_forest",
+    "selection_pr_auc": {
+      "historical_rate": 0.06818181818181818,
+      "logistic": 0.38470951394463426,
+      "random_forest": 0.7582502846978055
+    },
+    "probability_status": "RAW_SCORE_NOT_CALIBRATED",
+    "selection_rule_average_precision": {
+      "historical_rate": 0.06818181818181818,
+      "proximity_rule": 0.24594403214803276,
+      "trend_crossing_rule": 0.4588305926781426,
+      "model_b_grid_warning": 0.35674670157428773
+    }
+  },
+  {
+    "parameter": "temperature",
+    "horizon": 120,
+    "threshold": {
+      "minimum": 25,
+      "maximum": 30,
+      "unit": "°C (sensor scale inferred)",
+      "species": "Clarias gariepinus (African catfish)",
+      "context": "SNI 6484.3:2014 range quoted in aquaculture experiment; transfer to this pond is unverified",
+      "source": "https://ejournal-balitbang.kkp.go.id/index.php/jra/article/download/12653/8517#page=16",
+      "approval": "RESEARCH_ONLY_UNAPPROVED"
+    },
+    "status": "experimental",
+    "splits": {
+      "train": {
+        "positive": 1338,
+        "negative": 6754,
+        "unknown": 10061,
+        "positive_ratio": 0.16534849233811172,
+        "independent_episode_clusters": 24,
+        "clusters_total": 24,
+        "episode_durations_minutes": [
+          573.2951321,
+          320.19377210000005,
+          915.58427985,
+          932.3834962666666,
+          1068.88654515,
+          1125.8519317833334,
+          497.69014331666665,
+          757.75159865,
+          961.7846794166667,
+          1178.0793416166666,
+          687.4086910000001,
+          545.9836433166666,
+          285.5939351166666,
+          170.09572688333336,
+          447.29197818333336,
+          999.5831084,
+          128.09788681666666,
+          684.8108500666666,
+          579.5867087166666,
+          312.41360460000004,
+          1037.77559885,
+          438.8907900166667,
+          545.9929930166667,
+          132.2998521
+        ],
+        "calendar_days": 28
+      },
+      "selection": {
+        "positive": 163,
+        "negative": 1084,
+        "unknown": 698,
+        "positive_ratio": 0.13071371291098638,
+        "independent_episode_clusters": 3,
+        "clusters_total": 3,
+        "episode_durations_minutes": [
+          10.438552666666668,
+          132.29873541666666,
+          823.1922430666667
+        ],
+        "calendar_days": 4
+      },
+      "calibration": {
+        "positive": 171,
+        "negative": 842,
+        "unknown": 932,
+        "positive_ratio": 0.1688055281342547,
+        "independent_episode_clusters": 3,
+        "clusters_total": 3,
+        "episode_durations_minutes": [
+          726.58819525,
+          709.7878601,
+          392.6923265833333
+        ],
+        "calendar_days": 4
+      }
+    },
+    "eligible_episode_clusters": {
+      "train": 24,
+      "selection": 3,
+      "calibration": 3
+    },
+    "algorithm": "random_forest",
+    "selection_pr_auc": {
+      "historical_rate": 0.13071371291098638,
+      "logistic": 0.46649513274534343,
+      "random_forest": 0.8331400793263642
+    },
+    "probability_status": "RAW_SCORE_NOT_CALIBRATED",
+    "selection_rule_average_precision": {
+      "historical_rate": 0.13071371291098638,
+      "proximity_rule": 0.32296920913854377,
+      "trend_crossing_rule": 0.5298967741686095,
+      "model_b_grid_warning": 0.4616492429177554
+    }
+  },
+  {
+    "parameter": "turbidity",
+    "horizon": 30,
+    "threshold": null,
+    "status": "unavailable",
+    "reason": "UNIT_OR_THRESHOLD_UNCONFIRMED",
+    "splits": {
+      "train": {
+        "positive": null,
+        "negative": null,
+        "unknown": 18153,
+        "independent_episode_clusters": null
+      },
+      "selection": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      },
+      "calibration": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      }
+    }
+  },
+  {
+    "parameter": "turbidity",
+    "horizon": 60,
+    "threshold": null,
+    "status": "unavailable",
+    "reason": "UNIT_OR_THRESHOLD_UNCONFIRMED",
+    "splits": {
+      "train": {
+        "positive": null,
+        "negative": null,
+        "unknown": 18153,
+        "independent_episode_clusters": null
+      },
+      "selection": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      },
+      "calibration": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      }
+    }
+  },
+  {
+    "parameter": "turbidity",
+    "horizon": 120,
+    "threshold": null,
+    "status": "unavailable",
+    "reason": "UNIT_OR_THRESHOLD_UNCONFIRMED",
+    "splits": {
+      "train": {
+        "positive": null,
+        "negative": null,
+        "unknown": 18153,
+        "independent_episode_clusters": null
+      },
+      "selection": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      },
+      "calibration": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      }
+    }
+  },
+  {
+    "parameter": "tds",
+    "horizon": 30,
+    "threshold": null,
+    "status": "unavailable",
+    "reason": "UNIT_OR_THRESHOLD_UNCONFIRMED",
+    "splits": {
+      "train": {
+        "positive": null,
+        "negative": null,
+        "unknown": 18153,
+        "independent_episode_clusters": null
+      },
+      "selection": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      },
+      "calibration": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      }
+    }
+  },
+  {
+    "parameter": "tds",
+    "horizon": 60,
+    "threshold": null,
+    "status": "unavailable",
+    "reason": "UNIT_OR_THRESHOLD_UNCONFIRMED",
+    "splits": {
+      "train": {
+        "positive": null,
+        "negative": null,
+        "unknown": 18153,
+        "independent_episode_clusters": null
+      },
+      "selection": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      },
+      "calibration": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      }
+    }
+  },
+  {
+    "parameter": "tds",
+    "horizon": 120,
+    "threshold": null,
+    "status": "unavailable",
+    "reason": "UNIT_OR_THRESHOLD_UNCONFIRMED",
+    "splits": {
+      "train": {
+        "positive": null,
+        "negative": null,
+        "unknown": 18153,
+        "independent_episode_clusters": null
+      },
+      "selection": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      },
+      "calibration": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      }
+    }
+  },
+  {
+    "parameter": "overall",
+    "horizon": 30,
+    "threshold": null,
+    "status": "unavailable",
+    "reason": "FULL_FOUR_PARAMETER_EVENT_UNAVAILABLE",
+    "splits": {
+      "train": {
+        "positive": null,
+        "negative": null,
+        "unknown": 18153,
+        "independent_episode_clusters": null
+      },
+      "selection": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      },
+      "calibration": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      }
+    }
+  },
+  {
+    "parameter": "overall",
+    "horizon": 60,
+    "threshold": null,
+    "status": "unavailable",
+    "reason": "FULL_FOUR_PARAMETER_EVENT_UNAVAILABLE",
+    "splits": {
+      "train": {
+        "positive": null,
+        "negative": null,
+        "unknown": 18153,
+        "independent_episode_clusters": null
+      },
+      "selection": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      },
+      "calibration": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      }
+    }
+  },
+  {
+    "parameter": "overall",
+    "horizon": 120,
+    "threshold": null,
+    "status": "unavailable",
+    "reason": "FULL_FOUR_PARAMETER_EVENT_UNAVAILABLE",
+    "splits": {
+      "train": {
+        "positive": null,
+        "negative": null,
+        "unknown": 18153,
+        "independent_episode_clusters": null
+      },
+      "selection": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      },
+      "calibration": {
+        "positive": null,
+        "negative": null,
+        "unknown": 1945,
+        "independent_episode_clusters": null
+      }
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "version": "clarias-and-site-excursion-research-v3.1",
+  "pond_thresholds": {
+    "catfish_control": {
+      "ph": {"minimum": 6.5, "maximum": 8.0, "margin": 0.45, "unit": "pH", "source": "https://www.bi.go.id/id/umkm/pembiayaan/Documents/7a88ae6b82d64bb7a201ce33492e37b8PolaPembiayaanUsahaKecilSyariahBudidayaPembesaranI.pdf#page=36", "kind": "LITERATURE_RESEARCH_RANGE", "approval": "RESEARCH_ONLY_UNAPPROVED"},
+      "temperature": {"minimum": 25, "maximum": 30, "margin": 2, "unit": "°C", "source": "https://ejournal-balitbang.kkp.go.id/index.php/jra/article/download/12653/8517#page=16", "kind": "LITERATURE_RESEARCH_RANGE", "approval": "RESEARCH_ONLY_UNAPPROVED"},
+      "turbidity": {"maximum": 88.8, "margin": 25, "unit": "NTU", "source": "TRAIN_ONLY_DATA_CONTROL_Q95", "kind": "SITE_EMPIRICAL_EXCURSION", "approval": "RESEARCH_ONLY_UNAPPROVED"},
+      "tds": {"maximum": 506, "margin": 75, "unit": "ppm", "source": "TRAIN_ONLY_DATA_CONTROL_Q95", "kind": "SITE_EMPIRICAL_EXCURSION", "approval": "RESEARCH_ONLY_UNAPPROVED"}
+    }
+  },
+  "score": {
+    "moderate": 40,
+    "high": 70,
+    "crossing_floor": 70,
+    "observed_excursion_floor": 85,
+    "trend_window_minutes": 30,
+    "trend_displacement_margin_multiple": 2,
+    "weights": {"current": 0.20, "forecast": 0.50, "trend": 0.18, "volatility": 0.05, "anomaly": 0.04, "duration": 0.03},
+    "use_experimental_intervals": false
+  }
+}
